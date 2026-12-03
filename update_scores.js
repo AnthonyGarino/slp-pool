@@ -46,6 +46,15 @@ const CONF_GROUPS = {
   AAC:              62,
 };
 
+// ── Full conference regular-season schedule length (games per team) ──
+// Counted from the 2026-27 ESPN schedules (max per team, non-neutral conf games).
+// Used for title-clinch math; conferences not listed wait for the conf tournament.
+const CONF_SCHEDULE_GAMES = {
+  1: 16,  2: 18,  3: 18,  4: 20,  5: 20,  6: 16,  7: 20,  8: 18,  9: 22, 10: 18,
+  11: 18, 12: 14, 13: 20, 14: 22, 16: 14, 18: 20, 19: 16, 20: 16, 22: 18, 23: 18,
+  24: 20, 25: 22, 26: 19, 27: 18, 29: 17, 44: 18, 45: 20, 46: 14, 49: 14, 62: 18,
+};
+
 // ── Manual name map: data.json name → ESPN team ID ────────────────────
 const MANUAL_MAP = {
   'Uconn':               '41',
@@ -629,10 +638,11 @@ async function main() {
     }
   }
 
-  // Clinch detection: award title points when the outcome is decided.
-  // Uses max games played in the conference as a proxy for total schedule length.
+  // Clinch detection: award title points only when the outcome is decided.
+  // Uses each conference's FULL regular-season schedule length (CONF_SCHEDULE_GAMES),
+  // never games-played-so-far — otherwise a 1-0 team looks "clinched" in November.
   // Two cases: (A) sole leader who can't be caught even in worst case,
-  //            (B) tied leaders who have all finished their conference schedule.
+  //            (B) tied leaders who have all finished and can't be joined/passed.
   const confClinched = {};
   for (const [gidStr, teams] of Object.entries(standingsCache)) {
     const gid = Number(gidStr);
@@ -645,33 +655,36 @@ async function main() {
       const gp = rec.confW + rec.confL;
       if (gp > maxGamesPlayed) maxGamesPlayed = gp;
     }
+    // Full schedule length; unknown conferences fall back to a conservative 22
+    // (so they effectively wait for the conference tournament).
+    const totalGames = Math.max(CONF_SCHEDULE_GAMES[gid] || 22, maxGamesPlayed);
 
     if (tiedCount > 1) {
-      // Multiple teams tied for the lead — clinch only if ALL tied leaders
-      // have completed their conference schedule (no remaining games)
-      let allDone = true;
-      for (const [tid, rec] of Object.entries(teams)) {
+      // Tied leaders — clinch only if every tied leader has finished the full
+      // schedule AND no other team can still reach the leaders' WPct.
+      let clinched = true;
+      for (const rec of Object.values(teams)) {
+        const gp = rec.confW + rec.confL;
         if (rec.confWPct === leaderWPct) {
-          const gp = rec.confW + rec.confL;
-          if (gp < maxGamesPlayed) { allDone = false; break; }
+          if (gp < totalGames) { clinched = false; break; }
+        } else {
+          const best = (rec.confW + Math.max(0, totalGames - gp)) / totalGames;
+          if (best >= leaderWPct) { clinched = false; break; }
         }
       }
-      confClinched[gid] = allDone;
+      confClinched[gid] = clinched;
     } else {
-      // Sole leader — clinch if no chaser can catch the leader's WORST case.
-      // Leader's worst case: they lose all remaining games.
+      // Sole leader — clinch if no chaser can reach the leader's WORST case
+      // (leader loses every remaining game of the full schedule).
       const leaderRec = Object.values(teams).find(r => r.confWPct === leaderWPct);
-      const leaderGP  = leaderRec.confW + leaderRec.confL;
-      const leaderWorstW = leaderRec.confW;  // loses all remaining
-      // Leader's worst WPct when all teams have played maxGamesPlayed games
-      const leaderWorstWPct = maxGamesPlayed > 0 ? leaderWorstW / maxGamesPlayed : 0;
+      const leaderWorstWPct = leaderRec.confW / totalGames;
 
       let anyoneCanCatch = false;
-      for (const [tid, rec] of Object.entries(teams)) {
-        if (rec.confWPct === leaderWPct) continue;
+      for (const rec of Object.values(teams)) {
+        if (rec === leaderRec) continue;
         const gp        = rec.confW + rec.confL;
-        const remaining = Math.max(0, maxGamesPlayed - gp);
-        const bestPossible = maxGamesPlayed > 0 ? (rec.confW + remaining) / maxGamesPlayed : 0;
+        const remaining = Math.max(0, totalGames - gp);
+        const bestPossible = (rec.confW + remaining) / totalGames;
         if (bestPossible >= leaderWorstWPct) { anyoneCanCatch = true; break; }
       }
       confClinched[gid] = !anyoneCanCatch;
