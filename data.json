@@ -408,7 +408,7 @@
     {
       "name": "Cohnmelo",
       "totalValue": 99,
-      "score": 86,
+      "score": 88,
       "picks": {
         "ACC": {
           "team": "Notre Dame",
@@ -446,8 +446,8 @@
         {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
-          "counts": false
+          "points": 8,
+          "counts": true
         },
         {
           "team": "LSU",
@@ -459,7 +459,7 @@
           "team": "UT Arlington",
           "value": 7,
           "points": 6,
-          "counts": true
+          "counts": false
         },
         {
           "team": "IU Indy",
@@ -545,7 +545,7 @@
           "counts": false
         }
       ],
-      "previousRank": 3
+      "previousRank": 2
     },
     {
       "name": "Frankingeneral 2",
@@ -616,7 +616,7 @@
           "counts": true
         }
       ],
-      "previousRank": 3
+      "previousRank": 2
     },
     {
       "name": "Crazyab",
@@ -692,7 +692,7 @@
     {
       "name": "Ooogghzzzzieerrss",
       "totalValue": 100,
-      "score": 82,
+      "score": 83,
       "picks": {
         "ACC": {
           "team": "Louisville",
@@ -730,8 +730,8 @@
         {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
-          "counts": false
+          "points": 8,
+          "counts": true
         },
         {
           "team": "UC Santa Barbara",
@@ -749,7 +749,7 @@
           "team": "Western Carolina",
           "value": 6,
           "points": 7,
-          "counts": true
+          "counts": false
         },
         {
           "team": "St Bonaventure",
@@ -758,7 +758,78 @@
           "counts": true
         }
       ],
-      "previousRank": 5
+      "previousRank": 6
+    },
+    {
+      "name": "ODog",
+      "totalValue": 100,
+      "score": 83,
+      "picks": {
+        "ACC": {
+          "team": "Duke",
+          "value": 16,
+          "points": 7
+        },
+        "Big Ten": {
+          "team": "USC",
+          "value": 11,
+          "points": 11
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 6
+        },
+        "Big East": {
+          "team": "Xavier",
+          "value": 8,
+          "points": 7
+        },
+        "SEC": {
+          "team": "Vanderbilt",
+          "value": 12,
+          "points": 10
+        }
+      },
+      "wildcards": [
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "LSU",
+          "value": 7,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "Western Carolina",
+          "value": 6,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Coastal Carolina",
+          "value": 5,
+          "points": 4,
+          "counts": false
+        }
+      ],
+      "previousRank": 9
     },
     {
       "name": "Crash Course",
@@ -829,7 +900,7 @@
           "counts": false
         }
       ],
-      "previousRank": 8
+      "previousRank": 6
     },
     {
       "name": "Mehta World Peace",
@@ -900,83 +971,12 @@
           "counts": true
         }
       ],
-      "previousRank": 8
-    },
-    {
-      "name": "ODog",
-      "totalValue": 100,
-      "score": 81,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "USC",
-          "value": 11,
-          "points": 11
-        },
-        "Big 12": {
-          "team": "Baylor",
-          "value": 10,
-          "points": 6
-        },
-        "Big East": {
-          "team": "Xavier",
-          "value": 8,
-          "points": 7
-        },
-        "SEC": {
-          "team": "Vanderbilt",
-          "value": 12,
-          "points": 10
-        }
-      },
-      "wildcards": [
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "LSU",
-          "value": 7,
-          "points": 10,
-          "counts": true
-        },
-        {
-          "team": "Western Carolina",
-          "value": 6,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "Florida International",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Coastal Carolina",
-          "value": 5,
-          "points": 4,
-          "counts": false
-        }
-      ],
-      "previousRank": 5
+      "previousRank": 6
     },
     {
       "name": "See Alice",
       "totalValue": 100,
-      "score": 81,
+      "score": 82,
       "picks": {
         "ACC": {
           "team": "North Carolina State",
@@ -1008,8 +1008,8 @@
         {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
-          "counts": false
+          "points": 8,
+          "counts": true
         },
         {
           "team": "UC Santa Barbara",
@@ -1027,7 +1027,7 @@
           "team": "Western Carolina",
           "value": 6,
           "points": 7,
-          "counts": true
+          "counts": false
         },
         {
           "team": "St Bonaventure",
@@ -1042,7 +1042,78 @@
           "counts": true
         }
       ],
-      "previousRank": 8
+      "previousRank": 9
+    },
+    {
+      "name": "3 Irishmen",
+      "totalValue": 100,
+      "score": 81,
+      "picks": {
+        "ACC": {
+          "team": "Florida State",
+          "value": 9,
+          "points": 8
+        },
+        "Big Ten": {
+          "team": "Indiana",
+          "value": 10,
+          "points": 13
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 6
+        },
+        "Big East": {
+          "team": "Xavier",
+          "value": 8,
+          "points": 7
+        },
+        "SEC": {
+          "team": "Florida",
+          "value": 16,
+          "points": 8
+        }
+      },
+      "wildcards": [
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "Grand Canyon",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Richmond",
+          "value": 7,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "Washington State",
+          "value": 5,
+          "points": 4,
+          "counts": false
+        },
+        {
+          "team": "Ball State",
+          "value": 5,
+          "points": 5,
+          "counts": true
+        }
+      ],
+      "previousRank": 13
     },
     {
       "name": "DanDiego623",
@@ -1113,7 +1184,7 @@
           "counts": true
         }
       ],
-      "previousRank": 12
+      "previousRank": 11
     },
     {
       "name": "Faconal",
@@ -1184,37 +1255,37 @@
           "counts": true
         }
       ],
-      "previousRank": 12
+      "previousRank": 11
     },
     {
-      "name": "3 Irishmen",
+      "name": "Chad Kutzke",
       "totalValue": 100,
-      "score": 79,
+      "score": 80,
       "picks": {
         "ACC": {
-          "team": "Florida State",
-          "value": 9,
-          "points": 8
+          "team": "Duke",
+          "value": 16,
+          "points": 7
         },
         "Big Ten": {
-          "team": "Indiana",
-          "value": 10,
-          "points": 13
+          "team": "UCLA",
+          "value": 13,
+          "points": 10
         },
         "Big 12": {
-          "team": "Baylor",
-          "value": 10,
-          "points": 6
-        },
-        "Big East": {
-          "team": "Xavier",
+          "team": "Arizona State",
           "value": 8,
           "points": 7
         },
+        "Big East": {
+          "team": "Providence",
+          "value": 10,
+          "points": 6
+        },
         "SEC": {
-          "team": "Florida",
-          "value": 16,
-          "points": 8
+          "team": "LSU",
+          "value": 7,
+          "points": 10
         }
       },
       "wildcards": [
@@ -1225,37 +1296,37 @@
           "counts": true
         },
         {
-          "team": "Grand Canyon",
+          "team": "McNeese State",
           "value": 10,
           "points": 8,
           "counts": true
         },
         {
-          "team": "McNeese State",
-          "value": 10,
+          "team": "New Mexico",
+          "value": 9,
           "points": 6,
           "counts": true
         },
         {
-          "team": "Richmond",
-          "value": 7,
+          "team": "Western Carolina",
+          "value": 6,
           "points": 7,
           "counts": true
         },
         {
-          "team": "Washington State",
+          "team": "Old Dominion",
+          "value": 6,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "East Texas A&M",
           "value": 5,
           "points": 4,
           "counts": false
-        },
-        {
-          "team": "Ball State",
-          "value": 5,
-          "points": 5,
-          "counts": true
         }
       ],
-      "previousRank": 11
+      "previousRank": 19
     },
     {
       "name": "Neff Jorko",
@@ -1326,7 +1397,7 @@
           "counts": true
         }
       ],
-      "previousRank": 15
+      "previousRank": 13
     },
     {
       "name": "Glazed Donuts",
@@ -1397,7 +1468,7 @@
           "counts": false
         }
       ],
-      "previousRank": 15
+      "previousRank": 13
     },
     {
       "name": "HALLIN2",
@@ -1468,7 +1539,7 @@
           "counts": false
         }
       ],
-      "previousRank": 15
+      "previousRank": 13
     },
     {
       "name": "BOOMCHEE-BOOMCHEE",
@@ -1539,7 +1610,7 @@
           "counts": true
         }
       ],
-      "previousRank": 15
+      "previousRank": 13
     },
     {
       "name": "In-State Tuition",
@@ -1610,12 +1681,12 @@
           "counts": true
         }
       ],
-      "previousRank": 15
+      "previousRank": 13
     },
     {
-      "name": "Chad Kutzke",
+      "name": "SK2",
       "totalValue": 100,
-      "score": 78,
+      "score": 79,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -1623,19 +1694,19 @@
           "points": 7
         },
         "Big Ten": {
-          "team": "UCLA",
-          "value": 13,
-          "points": 10
+          "team": "Illinois",
+          "value": 16,
+          "points": 8
         },
         "Big 12": {
-          "team": "Arizona State",
-          "value": 8,
-          "points": 7
+          "team": "Utah",
+          "value": 6,
+          "points": 4
         },
         "Big East": {
-          "team": "Providence",
-          "value": 10,
-          "points": 6
+          "team": "Georgetown",
+          "value": 7,
+          "points": 7
         },
         "SEC": {
           "team": "LSU",
@@ -1645,6 +1716,12 @@
       },
       "wildcards": [
         {
+          "team": "Grand Canyon",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
           "team": "High Point",
           "value": 10,
           "points": 11,
@@ -1653,23 +1730,17 @@
         {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
+          "points": 8,
           "counts": true
         },
         {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 6,
+          "team": "Ole Miss",
+          "value": 7,
+          "points": 8,
           "counts": true
         },
         {
-          "team": "Western Carolina",
-          "value": 6,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "Old Dominion",
+          "team": "Boston College",
           "value": 6,
           "points": 8,
           "counts": true
@@ -1681,7 +1752,7 @@
           "counts": false
         }
       ],
-      "previousRank": 12
+      "previousRank": 27
     },
     {
       "name": "ConnorPelton28",
@@ -1752,7 +1823,7 @@
           "counts": true
         }
       ],
-      "previousRank": 21
+      "previousRank": 19
     },
     {
       "name": "DrewL",
@@ -1823,7 +1894,7 @@
           "counts": false
         }
       ],
-      "previousRank": 21
+      "previousRank": 19
     },
     {
       "name": "JuliannaL",
@@ -1894,7 +1965,7 @@
           "counts": false
         }
       ],
-      "previousRank": 21
+      "previousRank": 19
     },
     {
       "name": "Razor Razorbacks",
@@ -1965,7 +2036,7 @@
           "counts": true
         }
       ],
-      "previousRank": 21
+      "previousRank": 19
     },
     {
       "name": "The Ronteir Clarke Exp",
@@ -2036,7 +2107,7 @@
           "counts": true
         }
       ],
-      "previousRank": 21
+      "previousRank": 19
     },
     {
       "name": "Curt's Winners",
@@ -2107,7 +2178,7 @@
           "counts": true
         }
       ],
-      "previousRank": 21
+      "previousRank": 19
     },
     {
       "name": "mattymattimatte1",
@@ -2178,12 +2249,12 @@
           "counts": true
         }
       ],
-      "previousRank": 21
+      "previousRank": 19
     },
     {
-      "name": "SK2",
+      "name": "Donut Holes",
       "totalValue": 100,
-      "score": 77,
+      "score": 78,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -2196,13 +2267,13 @@
           "points": 8
         },
         "Big 12": {
-          "team": "Utah",
-          "value": 6,
-          "points": 4
+          "team": "Oklahoma State",
+          "value": 8,
+          "points": 8
         },
         "Big East": {
-          "team": "Georgetown",
-          "value": 7,
+          "team": "Xavier",
+          "value": 8,
           "points": 7
         },
         "SEC": {
@@ -2213,12 +2284,6 @@
       },
       "wildcards": [
         {
-          "team": "Grand Canyon",
-          "value": 10,
-          "points": 8,
-          "counts": true
-        },
-        {
           "team": "High Point",
           "value": 10,
           "points": 11,
@@ -2227,19 +2292,19 @@
         {
           "team": "McNeese State",
           "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "New Mexico",
+          "value": 9,
           "points": 6,
           "counts": true
         },
         {
-          "team": "Ole Miss",
-          "value": 7,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Boston College",
+          "team": "Western Carolina",
           "value": 6,
-          "points": 8,
+          "points": 7,
           "counts": true
         },
         {
@@ -2247,9 +2312,15 @@
           "value": 5,
           "points": 4,
           "counts": false
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 6,
+          "counts": true
         }
       ],
-      "previousRank": 15
+      "previousRank": 35
     },
     {
       "name": "Cignatty",
@@ -2320,7 +2391,7 @@
           "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 27
     },
     {
       "name": "GoIrish831",
@@ -2391,7 +2462,7 @@
           "counts": false
         }
       ],
-      "previousRank": 29
+      "previousRank": 27
     },
     {
       "name": "Moron #1",
@@ -2462,7 +2533,7 @@
           "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 27
     },
     {
       "name": "Briggs 2",
@@ -2533,7 +2604,7 @@
           "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 27
     },
     {
       "name": "CT Ice Cream Tour",
@@ -2604,7 +2675,7 @@
           "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 27
     },
     {
       "name": "Logger Scoots 1",
@@ -2675,7 +2746,7 @@
           "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 27
     },
     {
       "name": "ZBo10",
@@ -2746,12 +2817,83 @@
           "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 27
     },
     {
-      "name": "Donut Holes",
+      "name": "Logger Scoots 2",
       "totalValue": 100,
-      "score": 76,
+      "score": 77,
+      "picks": {
+        "ACC": {
+          "team": "Syracuse",
+          "value": 8,
+          "points": 6
+        },
+        "Big Ten": {
+          "team": "UCLA",
+          "value": 13,
+          "points": 10
+        },
+        "Big 12": {
+          "team": "BYU",
+          "value": 12,
+          "points": 8
+        },
+        "Big East": {
+          "team": "Georgetown",
+          "value": 7,
+          "points": 7
+        },
+        "SEC": {
+          "team": "Florida",
+          "value": 16,
+          "points": 8
+        }
+      },
+      "wildcards": [
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "Memphis",
+          "value": 9,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "UTEP",
+          "value": 5,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Kansas City",
+          "value": 5,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Denver",
+          "value": 5,
+          "points": 2,
+          "counts": false
+        }
+      ],
+      "previousRank": 42
+    },
+    {
+      "name": "Katzy33",
+      "totalValue": 100,
+      "score": 77,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -2759,19 +2901,19 @@
           "points": 7
         },
         "Big Ten": {
-          "team": "Illinois",
-          "value": 16,
-          "points": 8
+          "team": "Maryland",
+          "value": 8,
+          "points": 6
         },
         "Big 12": {
-          "team": "Oklahoma State",
-          "value": 8,
-          "points": 8
+          "team": "Kansas",
+          "value": 14,
+          "points": 9
         },
         "Big East": {
-          "team": "Xavier",
-          "value": 8,
-          "points": 7
+          "team": "Marquette",
+          "value": 12,
+          "points": 6
         },
         "SEC": {
           "team": "LSU",
@@ -2789,19 +2931,13 @@
         {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
+          "points": 8,
           "counts": true
         },
         {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Western Carolina",
-          "value": 6,
-          "points": 7,
+          "team": "George Washington",
+          "value": 8,
+          "points": 8,
           "counts": true
         },
         {
@@ -2811,13 +2947,161 @@
           "counts": false
         },
         {
+          "team": "Kansas City",
+          "value": 5,
+          "points": 6,
+          "counts": true
+        },
+        {
           "team": "Florida International",
           "value": 5,
           "points": 6,
           "counts": true
         }
       ],
-      "previousRank": 21
+      "previousRank": 42
+    },
+    {
+      "name": "DelKo LLP",
+      "totalValue": 100,
+      "score": 77,
+      "picks": {
+        "ACC": {
+          "team": "Duke",
+          "value": 16,
+          "points": 7
+        },
+        "Big Ten": {
+          "team": "Iowa",
+          "value": 9,
+          "points": 7
+        },
+        "Big 12": {
+          "team": "BYU",
+          "value": 12,
+          "points": 8
+        },
+        "Big East": {
+          "team": "Georgetown",
+          "value": 7,
+          "points": 7
+        },
+        "SEC": {
+          "team": "Auburn",
+          "value": 9,
+          "points": 6
+        }
+      },
+      "wildcards": [
+        {
+          "team": "Saint Marys",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Grand Canyon",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "LSU",
+          "value": 7,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "VMI",
+          "value": 5,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 6,
+          "counts": false
+        }
+      ],
+      "previousRank": 42
+    },
+    {
+      "name": "Alex and Rob",
+      "totalValue": 100,
+      "score": 77,
+      "picks": {
+        "ACC": {
+          "team": "Boston College",
+          "value": 6,
+          "points": 8
+        },
+        "Big Ten": {
+          "team": "Michigan State",
+          "value": 15,
+          "points": 9
+        },
+        "Big 12": {
+          "team": "Colorado",
+          "value": 6,
+          "points": 5
+        },
+        "Big East": {
+          "team": "Georgetown",
+          "value": 7,
+          "points": 7
+        },
+        "SEC": {
+          "team": "Florida",
+          "value": 16,
+          "points": 8
+        }
+      },
+      "wildcards": [
+        {
+          "team": "Murray State",
+          "value": 10,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Montana State",
+          "value": 10,
+          "points": 5,
+          "counts": true
+        },
+        {
+          "team": "UNC Wilmington",
+          "value": 10,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "San Diego",
+          "value": 5,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Loyola MD",
+          "value": 5,
+          "points": 3,
+          "counts": false
+        }
+      ],
+      "previousRank": 42
     },
     {
       "name": "mattymattimatte2",
@@ -2888,7 +3172,7 @@
           "counts": false
         }
       ],
-      "previousRank": 40
+      "previousRank": 35
     },
     {
       "name": "Boo and Alex",
@@ -2959,7 +3243,7 @@
           "counts": true
         }
       ],
-      "previousRank": 40
+      "previousRank": 35
     },
     {
       "name": "Frankingeneral 1",
@@ -3030,7 +3314,7 @@
           "counts": false
         }
       ],
-      "previousRank": 40
+      "previousRank": 35
     },
     {
       "name": "Briggs 1",
@@ -3101,7 +3385,7 @@
           "counts": false
         }
       ],
-      "previousRank": 40
+      "previousRank": 35
     },
     {
       "name": "TommyL",
@@ -3172,7 +3456,7 @@
           "counts": false
         }
       ],
-      "previousRank": 40
+      "previousRank": 35
     },
     {
       "name": "DrCTX4",
@@ -3243,17 +3527,17 @@
           "counts": true
         }
       ],
-      "previousRank": 40
+      "previousRank": 35
     },
     {
-      "name": "Logger Scoots 2",
+      "name": "Jim Tuite",
       "totalValue": 100,
-      "score": 75,
+      "score": 76,
       "picks": {
         "ACC": {
-          "team": "Syracuse",
-          "value": 8,
-          "points": 6
+          "team": "Duke",
+          "value": 16,
+          "points": 7
         },
         "Big Ten": {
           "team": "UCLA",
@@ -3261,9 +3545,9 @@
           "points": 10
         },
         "Big 12": {
-          "team": "BYU",
-          "value": 12,
-          "points": 8
+          "team": "Arizona State",
+          "value": 8,
+          "points": 7
         },
         "Big East": {
           "team": "Georgetown",
@@ -3278,77 +3562,6 @@
       },
       "wildcards": [
         {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "Memphis",
-          "value": 9,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "UTEP",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Kansas City",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Denver",
-          "value": 5,
-          "points": 2,
-          "counts": false
-        }
-      ],
-      "previousRank": 29
-    },
-    {
-      "name": "Katzy33",
-      "totalValue": 100,
-      "score": 75,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "Maryland",
-          "value": 8,
-          "points": 6
-        },
-        "Big 12": {
-          "team": "Kansas",
-          "value": 14,
-          "points": 9
-        },
-        "Big East": {
-          "team": "Marquette",
-          "value": 12,
-          "points": 6
-        },
-        "SEC": {
-          "team": "LSU",
-          "value": 7,
-          "points": 10
-        }
-      },
-      "wildcards": [
-        {
           "team": "High Point",
           "value": 10,
           "points": 11,
@@ -3357,12 +3570,6 @@
         {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "George Washington",
-          "value": 8,
           "points": 8,
           "counts": true
         },
@@ -3373,7 +3580,7 @@
           "counts": false
         },
         {
-          "team": "Kansas City",
+          "team": "New Hampshire",
           "value": 5,
           "points": 6,
           "counts": true
@@ -3383,33 +3590,110 @@
           "value": 5,
           "points": 6,
           "counts": true
+        },
+        {
+          "team": "Kansas City",
+          "value": 5,
+          "points": 6,
+          "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 48
     },
     {
-      "name": "DelKo LLP",
+      "name": "Coco 2",
       "totalValue": 100,
-      "score": 75,
+      "score": 76,
       "picks": {
         "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 7
+          "team": "North Carolina",
+          "value": 12,
+          "points": 6
         },
         "Big Ten": {
-          "team": "Iowa",
+          "team": "Wisconsin",
           "value": 9,
           "points": 7
         },
         "Big 12": {
-          "team": "BYU",
-          "value": 12,
-          "points": 8
+          "team": "Houston",
+          "value": 15,
+          "points": 10
         },
         "Big East": {
-          "team": "Georgetown",
+          "team": "Xavier",
+          "value": 8,
+          "points": 7
+        },
+        "SEC": {
+          "team": "Alabama",
+          "value": 13,
+          "points": 6
+        }
+      },
+      "wildcards": [
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Charlotte",
           "value": 7,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Western Carolina",
+          "value": 6,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "East Texas A&M",
+          "value": 5,
+          "points": 4,
+          "counts": false
+        }
+      ],
+      "previousRank": 48
+    },
+    {
+      "name": "Value Vulture",
+      "totalValue": 100,
+      "score": 76,
+      "picks": {
+        "ACC": {
+          "team": "Wake Forest",
+          "value": 7,
+          "points": 7
+        },
+        "Big Ten": {
+          "team": "Indiana",
+          "value": 10,
+          "points": 13
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 6
+        },
+        "Big East": {
+          "team": "Xavier",
+          "value": 8,
           "points": 7
         },
         "SEC": {
@@ -3420,9 +3704,9 @@
       },
       "wildcards": [
         {
-          "team": "Saint Marys",
-          "value": 10,
-          "points": 8,
+          "team": "Gonzaga",
+          "value": 13,
+          "points": 6,
           "counts": true
         },
         {
@@ -3434,100 +3718,29 @@
         {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
-          "counts": false
-        },
-        {
-          "team": "LSU",
-          "value": 7,
-          "points": 10,
-          "counts": true
-        },
-        {
-          "team": "VMI",
-          "value": 5,
           "points": 8,
           "counts": true
         },
         {
-          "team": "Florida International",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        }
-      ],
-      "previousRank": 29
-    },
-    {
-      "name": "Alex and Rob",
-      "totalValue": 100,
-      "score": 75,
-      "picks": {
-        "ACC": {
-          "team": "Boston College",
-          "value": 6,
-          "points": 8
-        },
-        "Big Ten": {
-          "team": "Michigan State",
-          "value": 15,
-          "points": 9
-        },
-        "Big 12": {
-          "team": "Colorado",
-          "value": 6,
-          "points": 5
-        },
-        "Big East": {
-          "team": "Georgetown",
-          "value": 7,
-          "points": 7
-        },
-        "SEC": {
-          "team": "Florida",
-          "value": 16,
-          "points": 8
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Murray State",
+          "team": "Vermont",
           "value": 10,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Montana State",
-          "value": 10,
-          "points": 5,
-          "counts": true
-        },
-        {
-          "team": "UNC Wilmington",
-          "value": 10,
-          "points": 10,
-          "counts": true
-        },
-        {
-          "team": "San Diego",
-          "value": 5,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Loyola MD",
-          "value": 5,
           "points": 3,
           "counts": false
+        },
+        {
+          "team": "Arizona State",
+          "value": 8,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "St Bonaventure",
+          "value": 5,
+          "points": 8,
+          "counts": true
         }
       ],
-      "previousRank": 29
+      "previousRank": 48
     },
     {
       "name": "WCS",
@@ -3598,7 +3811,7 @@
           "counts": false
         }
       ],
-      "previousRank": 49
+      "previousRank": 42
     },
     {
       "name": "SUNSHINE",
@@ -3669,220 +3882,7 @@
           "counts": false
         }
       ],
-      "previousRank": 49
-    },
-    {
-      "name": "Jim Tuite",
-      "totalValue": 100,
-      "score": 74,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "UCLA",
-          "value": 13,
-          "points": 10
-        },
-        "Big 12": {
-          "team": "Arizona State",
-          "value": 8,
-          "points": 7
-        },
-        "Big East": {
-          "team": "Georgetown",
-          "value": 7,
-          "points": 7
-        },
-        "SEC": {
-          "team": "Florida",
-          "value": 16,
-          "points": 8
-        }
-      },
-      "wildcards": [
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "East Texas A&M",
-          "value": 5,
-          "points": 4,
-          "counts": false
-        },
-        {
-          "team": "New Hampshire",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Florida International",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Kansas City",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        }
-      ],
-      "previousRank": 40
-    },
-    {
-      "name": "Coco 2",
-      "totalValue": 100,
-      "score": 74,
-      "picks": {
-        "ACC": {
-          "team": "North Carolina",
-          "value": 12,
-          "points": 6
-        },
-        "Big Ten": {
-          "team": "Wisconsin",
-          "value": 9,
-          "points": 7
-        },
-        "Big 12": {
-          "team": "Houston",
-          "value": 15,
-          "points": 10
-        },
-        "Big East": {
-          "team": "Xavier",
-          "value": 8,
-          "points": 7
-        },
-        "SEC": {
-          "team": "Alabama",
-          "value": 13,
-          "points": 6
-        }
-      },
-      "wildcards": [
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Charlotte",
-          "value": 7,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Western Carolina",
-          "value": 6,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "Florida International",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "East Texas A&M",
-          "value": 5,
-          "points": 4,
-          "counts": false
-        }
-      ],
-      "previousRank": 40
-    },
-    {
-      "name": "Value Vulture",
-      "totalValue": 100,
-      "score": 74,
-      "picks": {
-        "ACC": {
-          "team": "Wake Forest",
-          "value": 7,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "Indiana",
-          "value": 10,
-          "points": 13
-        },
-        "Big 12": {
-          "team": "Baylor",
-          "value": 10,
-          "points": 6
-        },
-        "Big East": {
-          "team": "Xavier",
-          "value": 8,
-          "points": 7
-        },
-        "SEC": {
-          "team": "Auburn",
-          "value": 9,
-          "points": 6
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Gonzaga",
-          "value": 13,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Grand Canyon",
-          "value": 10,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Vermont",
-          "value": 10,
-          "points": 3,
-          "counts": false
-        },
-        {
-          "team": "Arizona State",
-          "value": 8,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "St Bonaventure",
-          "value": 5,
-          "points": 8,
-          "counts": true
-        }
-      ],
-      "previousRank": 40
+      "previousRank": 42
     },
     {
       "name": "Andrew Schwartz 3",
@@ -3953,7 +3953,7 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "Jelly Donuts",
@@ -4024,7 +4024,7 @@
           "counts": false
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "DrCTX3",
@@ -4095,7 +4095,7 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "Huskies1",
@@ -4166,7 +4166,7 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "DrCTX1",
@@ -4237,7 +4237,7 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "JBGoBlue",
@@ -4308,7 +4308,7 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "The Hawk Will Never Die",
@@ -4379,7 +4379,7 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "Logger Scoots 3",
@@ -4450,7 +4450,7 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
     },
     {
       "name": "Lets Sparty",
@@ -4521,7 +4521,220 @@
           "counts": true
         }
       ],
-      "previousRank": 51
+      "previousRank": 48
+    },
+    {
+      "name": "Domsey",
+      "totalValue": 100,
+      "score": 74,
+      "picks": {
+        "ACC": {
+          "team": "Duke",
+          "value": 16,
+          "points": 7
+        },
+        "Big Ten": {
+          "team": "Iowa",
+          "value": 9,
+          "points": 7
+        },
+        "Big 12": {
+          "team": "Utah",
+          "value": 6,
+          "points": 4
+        },
+        "Big East": {
+          "team": "Xavier",
+          "value": 8,
+          "points": 7
+        },
+        "SEC": {
+          "team": "LSU",
+          "value": 7,
+          "points": 10
+        }
+      },
+      "wildcards": [
+        {
+          "team": "Gonzaga",
+          "value": 13,
+          "points": 6,
+          "counts": false
+        },
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "New Mexico",
+          "value": 9,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Ole Miss",
+          "value": 7,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 6,
+          "counts": true
+        }
+      ],
+      "previousRank": 68
+    },
+    {
+      "name": "Bailey's Aces",
+      "totalValue": 100,
+      "score": 74,
+      "picks": {
+        "ACC": {
+          "team": "Duke",
+          "value": 16,
+          "points": 7
+        },
+        "Big Ten": {
+          "team": "Iowa",
+          "value": 9,
+          "points": 7
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 6
+        },
+        "Big East": {
+          "team": "Seton Hall",
+          "value": 7,
+          "points": 9
+        },
+        "SEC": {
+          "team": "Texas A&M",
+          "value": 10,
+          "points": 9
+        }
+      },
+      "wildcards": [
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "Miami OH",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Sam Houston",
+          "value": 7,
+          "points": 4,
+          "counts": false
+        },
+        {
+          "team": "Drake",
+          "value": 6,
+          "points": 5,
+          "counts": true
+        },
+        {
+          "team": "Rider",
+          "value": 5,
+          "points": 4,
+          "counts": true
+        }
+      ],
+      "previousRank": 68
+    },
+    {
+      "name": "LetsGoDuke",
+      "totalValue": 100,
+      "score": 74,
+      "picks": {
+        "ACC": {
+          "team": "Duke",
+          "value": 16,
+          "points": 7
+        },
+        "Big Ten": {
+          "team": "Indiana",
+          "value": 10,
+          "points": 13
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 6
+        },
+        "Big East": {
+          "team": "Marquette",
+          "value": 12,
+          "points": 6
+        },
+        "SEC": {
+          "team": "Vanderbilt",
+          "value": 12,
+          "points": 10
+        }
+      },
+      "wildcards": [
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Arizona State",
+          "value": 8,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "Washington State",
+          "value": 5,
+          "points": 4,
+          "counts": true
+        },
+        {
+          "team": "Richmond",
+          "value": 7,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "UTEP",
+          "value": 5,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Nicholls State",
+          "value": 5,
+          "points": 2,
+          "counts": false
+        }
+      ],
+      "previousRank": 68
     },
     {
       "name": "Sindarius was Sick",
@@ -4592,7 +4805,7 @@
           "counts": false
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
       "name": "Clip Team",
@@ -4663,7 +4876,7 @@
           "counts": false
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
       "name": "Reverse Course",
@@ -4734,7 +4947,7 @@
           "counts": true
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
       "name": "The New New Anti-Dentites",
@@ -4805,7 +5018,7 @@
           "counts": true
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
       "name": "PhiSlamaJama",
@@ -4876,7 +5089,7 @@
           "counts": true
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
       "name": "Maybe Next Year Nova",
@@ -4947,7 +5160,7 @@
           "counts": true
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
       "name": "Bridgestone Arena Nash Bash",
@@ -5018,7 +5231,7 @@
           "counts": true
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
       "name": "DrCTX2",
@@ -5089,12 +5302,12 @@
           "counts": true
         }
       ],
-      "previousRank": 63
+      "previousRank": 60
     },
     {
-      "name": "Domsey",
+      "name": "Go Big Blue",
       "totalValue": 100,
-      "score": 72,
+      "score": 73,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -5102,14 +5315,14 @@
           "points": 7
         },
         "Big Ten": {
-          "team": "Iowa",
-          "value": 9,
-          "points": 7
+          "team": "Northwestern",
+          "value": 6,
+          "points": 5
         },
         "Big 12": {
-          "team": "Utah",
-          "value": 6,
-          "points": 4
+          "team": "UCF",
+          "value": 7,
+          "points": 7
         },
         "Big East": {
           "team": "Xavier",
@@ -5117,34 +5330,22 @@
           "points": 7
         },
         "SEC": {
-          "team": "LSU",
-          "value": 7,
-          "points": 10
+          "team": "Florida",
+          "value": 16,
+          "points": 8
         }
       },
       "wildcards": [
         {
-          "team": "Gonzaga",
-          "value": 13,
-          "points": 6,
-          "counts": false
-        },
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 11,
+          "team": "Virginia",
+          "value": 15,
+          "points": 9,
           "counts": true
         },
         {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 6,
+          "team": "Boise State",
+          "value": 8,
+          "points": 7,
           "counts": true
         },
         {
@@ -5154,155 +5355,25 @@
           "counts": true
         },
         {
-          "team": "Florida International",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        }
-      ],
-      "previousRank": 51
-    },
-    {
-      "name": "Bailey's Aces",
-      "totalValue": 100,
-      "score": 72,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "Iowa",
-          "value": 9,
-          "points": 7
-        },
-        "Big 12": {
-          "team": "Baylor",
-          "value": 10,
-          "points": 6
-        },
-        "Big East": {
-          "team": "Seton Hall",
-          "value": 7,
-          "points": 9
-        },
-        "SEC": {
-          "team": "Texas A&M",
-          "value": 10,
-          "points": 9
-        }
-      },
-      "wildcards": [
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "Miami OH",
-          "value": 10,
+          "team": "Boston College",
+          "value": 6,
           "points": 8,
           "counts": true
         },
         {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Sam Houston",
-          "value": 7,
-          "points": 4,
-          "counts": false
-        },
-        {
-          "team": "Drake",
+          "team": "SE Louisiana",
           "value": 6,
-          "points": 5,
-          "counts": true
-        },
-        {
-          "team": "Rider",
-          "value": 5,
-          "points": 4,
-          "counts": true
-        }
-      ],
-      "previousRank": 51
-    },
-    {
-      "name": "LetsGoDuke",
-      "totalValue": 100,
-      "score": 72,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "Indiana",
-          "value": 10,
-          "points": 13
-        },
-        "Big 12": {
-          "team": "Baylor",
-          "value": 10,
-          "points": 6
-        },
-        "Big East": {
-          "team": "Marquette",
-          "value": 12,
-          "points": 6
-        },
-        "SEC": {
-          "team": "Vanderbilt",
-          "value": 12,
-          "points": 10
-        }
-      },
-      "wildcards": [
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Arizona State",
-          "value": 8,
           "points": 7,
           "counts": true
         },
         {
-          "team": "Washington State",
+          "team": "East Texas A&M",
           "value": 5,
           "points": 4,
-          "counts": true
-        },
-        {
-          "team": "Richmond",
-          "value": 7,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "UTEP",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Nicholls State",
-          "value": 5,
-          "points": 2,
           "counts": false
         }
       ],
-      "previousRank": 51
+      "previousRank": 74
     },
     {
       "name": "Remptorious 2",
@@ -5373,7 +5444,7 @@
           "counts": true
         }
       ],
-      "previousRank": 72
+      "previousRank": 68
     },
     {
       "name": "HALLIN1",
@@ -5444,7 +5515,7 @@
           "counts": true
         }
       ],
-      "previousRank": 72
+      "previousRank": 68
     },
     {
       "name": "Remptorious 1",
@@ -5515,12 +5586,12 @@
           "counts": true
         }
       ],
-      "previousRank": 72
+      "previousRank": 68
     },
     {
-      "name": "Go Big Blue",
+      "name": "EKirschn24",
       "totalValue": 100,
-      "score": 71,
+      "score": 72,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -5528,14 +5599,14 @@
           "points": 7
         },
         "Big Ten": {
-          "team": "Northwestern",
-          "value": 6,
-          "points": 5
+          "team": "Oregon",
+          "value": 7,
+          "points": 4
         },
         "Big 12": {
-          "team": "UCF",
-          "value": 7,
-          "points": 7
+          "team": "Oklahoma State",
+          "value": 8,
+          "points": 8
         },
         "Big East": {
           "team": "Xavier",
@@ -5543,50 +5614,50 @@
           "points": 7
         },
         "SEC": {
-          "team": "Florida",
-          "value": 16,
-          "points": 8
+          "team": "Mississippi State",
+          "value": 6,
+          "points": 7
         }
       },
       "wildcards": [
         {
-          "team": "Virginia",
-          "value": 15,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Boise State",
-          "value": 8,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "Ole Miss",
-          "value": 7,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Boston College",
-          "value": 6,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "SE Louisiana",
-          "value": 6,
-          "points": 5,
-          "counts": true
-        },
-        {
-          "team": "East Texas A&M",
-          "value": 5,
-          "points": 4,
+          "team": "Gonzaga",
+          "value": 13,
+          "points": 6,
           "counts": false
+        },
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Grand Canyon",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Tarleton",
+          "value": 7,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 6,
+          "counts": true
         }
       ],
-      "previousRank": 63
+      "previousRank": 81
     },
     {
       "name": "Return of the GMac",
@@ -5657,7 +5728,7 @@
           "counts": false
         }
       ],
-      "previousRank": 76
+      "previousRank": 74
     },
     {
       "name": "The General Is Back",
@@ -5728,7 +5799,7 @@
           "counts": true
         }
       ],
-      "previousRank": 76
+      "previousRank": 74
     },
     {
       "name": "Victory Dash",
@@ -5799,7 +5870,7 @@
           "counts": true
         }
       ],
-      "previousRank": 76
+      "previousRank": 74
     },
     {
       "name": "Coco 1",
@@ -5870,7 +5941,7 @@
           "counts": true
         }
       ],
-      "previousRank": 76
+      "previousRank": 74
     },
     {
       "name": "SunStorm",
@@ -5941,7 +6012,7 @@
           "counts": false
         }
       ],
-      "previousRank": 76
+      "previousRank": 74
     },
     {
       "name": "Low Top Cons",
@@ -6012,78 +6083,7 @@
           "counts": true
         }
       ],
-      "previousRank": 76
-    },
-    {
-      "name": "EKirschn24",
-      "totalValue": 100,
-      "score": 70,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "Oregon",
-          "value": 7,
-          "points": 4
-        },
-        "Big 12": {
-          "team": "Oklahoma State",
-          "value": 8,
-          "points": 8
-        },
-        "Big East": {
-          "team": "Xavier",
-          "value": 8,
-          "points": 7
-        },
-        "SEC": {
-          "team": "Mississippi State",
-          "value": 6,
-          "points": 7
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Gonzaga",
-          "value": 13,
-          "points": 6,
-          "counts": false
-        },
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Grand Canyon",
-          "value": 10,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Tarleton",
-          "value": 7,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Florida International",
-          "value": 5,
-          "points": 6,
-          "counts": true
-        }
-      ],
-      "previousRank": 72
+      "previousRank": 74
     },
     {
       "name": "Matt Wilson Bracket",
@@ -6154,7 +6154,7 @@
           "counts": true
         }
       ],
-      "previousRank": 82
+      "previousRank": 81
     },
     {
       "name": "Andrew Schwartz 2",
@@ -6225,7 +6225,7 @@
           "counts": false
         }
       ],
-      "previousRank": 82
+      "previousRank": 81
     },
     {
       "name": "JSJPCM",
@@ -6296,7 +6296,7 @@
           "counts": false
         }
       ],
-      "previousRank": 82
+      "previousRank": 81
     },
     {
       "name": "Where There's A Will, There's a Wade",
@@ -6367,7 +6367,7 @@
           "counts": true
         }
       ],
-      "previousRank": 82
+      "previousRank": 81
     },
     {
       "name": "Duke Blows",
@@ -6438,7 +6438,7 @@
           "counts": true
         }
       ],
-      "previousRank": 82
+      "previousRank": 81
     },
     {
       "name": "Oval Office",
@@ -6509,7 +6509,7 @@
           "counts": true
         }
       ],
-      "previousRank": 82
+      "previousRank": 81
     },
     {
       "name": "Huskies2",
@@ -7719,6 +7719,77 @@
       "previousRank": 103
     },
     {
+      "name": "DrakeMayeMVP",
+      "totalValue": 100,
+      "score": 66,
+      "picks": {
+        "ACC": {
+          "team": "Clemson",
+          "value": 11,
+          "points": 5
+        },
+        "Big Ten": {
+          "team": "Iowa",
+          "value": 9,
+          "points": 7
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 6
+        },
+        "Big East": {
+          "team": "Seton Hall",
+          "value": 7,
+          "points": 9
+        },
+        "SEC": {
+          "team": "Auburn",
+          "value": 9,
+          "points": 6
+        }
+      },
+      "wildcards": [
+        {
+          "team": "VCU",
+          "value": 12,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "New Mexico",
+          "value": 9,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Boise State",
+          "value": 8,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "Dayton",
+          "value": 10,
+          "points": 5,
+          "counts": true
+        },
+        {
+          "team": "East Texas A&M",
+          "value": 5,
+          "points": 4,
+          "counts": false
+        }
+      ],
+      "previousRank": 106
+    },
+    {
       "name": "Dirty Water",
       "totalValue": 100,
       "score": 65,
@@ -7787,78 +7858,78 @@
           "counts": true
         }
       ],
-      "previousRank": 106
+      "previousRank": 105
     },
     {
-      "name": "DrakeMayeMVP",
+      "name": "Mayday Malone",
       "totalValue": 100,
-      "score": 64,
+      "score": 65,
       "picks": {
         "ACC": {
-          "team": "Clemson",
-          "value": 11,
-          "points": 5
+          "team": "Miami",
+          "value": 13,
+          "points": 9
         },
         "Big Ten": {
-          "team": "Iowa",
-          "value": 9,
-          "points": 7
+          "team": "Nebraska",
+          "value": 12,
+          "points": 8
         },
         "Big 12": {
-          "team": "Baylor",
-          "value": 10,
+          "team": "Iowa State",
+          "value": 13,
           "points": 6
         },
         "Big East": {
-          "team": "Seton Hall",
-          "value": 7,
-          "points": 9
+          "team": "Providence",
+          "value": 10,
+          "points": 6
         },
         "SEC": {
-          "team": "Auburn",
-          "value": 9,
+          "team": "Arkansas",
+          "value": 13,
           "points": 6
         }
       },
       "wildcards": [
         {
-          "team": "VCU",
-          "value": 12,
-          "points": 7,
-          "counts": true
-        },
-        {
           "team": "McNeese State",
           "value": 10,
-          "points": 6,
+          "points": 8,
           "counts": true
         },
         {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Boise State",
+          "team": "Quinnipiac",
           "value": 8,
-          "points": 7,
+          "points": 3,
           "counts": true
         },
         {
-          "team": "Dayton",
-          "value": 10,
+          "team": "Boston College",
+          "value": 6,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Indiana State",
+          "value": 5,
           "points": 5,
           "counts": true
         },
         {
-          "team": "East Texas A&M",
+          "team": "CS Bakersfield",
           "value": 5,
-          "points": 4,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "Nicholls State",
+          "value": 5,
+          "points": 2,
           "counts": false
         }
       ],
-      "previousRank": 103
+      "previousRank": 109
     },
     {
       "name": "Logger Scoots 4",
@@ -7929,7 +8000,7 @@
           "counts": true
         }
       ],
-      "previousRank": 108
+      "previousRank": 106
     },
     {
       "name": "Andrew Schwartz 1",
@@ -8000,78 +8071,78 @@
           "counts": false
         }
       ],
-      "previousRank": 108
+      "previousRank": 106
     },
     {
-      "name": "Mayday Malone",
+      "name": "Bethany Hoops",
       "totalValue": 100,
-      "score": 63,
+      "score": 64,
       "picks": {
         "ACC": {
-          "team": "Miami",
-          "value": 13,
-          "points": 9
+          "team": "Syracuse",
+          "value": 8,
+          "points": 6
         },
         "Big Ten": {
-          "team": "Nebraska",
-          "value": 12,
-          "points": 8
+          "team": "Wisconsin",
+          "value": 9,
+          "points": 7
         },
         "Big 12": {
-          "team": "Iowa State",
-          "value": 13,
-          "points": 6
+          "team": "West Virginia",
+          "value": 9,
+          "points": 7
         },
         "Big East": {
-          "team": "Providence",
-          "value": 10,
-          "points": 6
+          "team": "Creighton",
+          "value": 11,
+          "points": 7
         },
         "SEC": {
-          "team": "Arkansas",
+          "team": "Alabama",
           "value": 13,
           "points": 6
         }
       },
       "wildcards": [
         {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
+          "team": "Wake Forest",
+          "value": 7,
+          "points": 7,
           "counts": true
         },
         {
-          "team": "Quinnipiac",
-          "value": 8,
-          "points": 3,
-          "counts": true
-        },
-        {
-          "team": "Boston College",
+          "team": "East Carolina",
           "value": 6,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Indiana State",
-          "value": 5,
           "points": 5,
           "counts": true
         },
         {
-          "team": "CS Bakersfield",
-          "value": 5,
-          "points": 6,
+          "team": "Little Rock",
+          "value": 8,
+          "points": 4,
+          "counts": false
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 8,
           "counts": true
         },
         {
-          "team": "Nicholls State",
-          "value": 5,
-          "points": 2,
-          "counts": false
+          "team": "Sacred Heart",
+          "value": 6,
+          "points": 5,
+          "counts": true
+        },
+        {
+          "team": "Gonzaga",
+          "value": 13,
+          "points": 6,
+          "counts": true
         }
       ],
-      "previousRank": 106
+      "previousRank": 112
     },
     {
       "name": "Ball Busters",
@@ -8142,7 +8213,7 @@
           "counts": true
         }
       ],
-      "previousRank": 111
+      "previousRank": 109
     },
     {
       "name": "Game… blouses",
@@ -8213,78 +8284,7 @@
           "counts": true
         }
       ],
-      "previousRank": 112
-    },
-    {
-      "name": "Bethany Hoops",
-      "totalValue": 100,
-      "score": 62,
-      "picks": {
-        "ACC": {
-          "team": "Syracuse",
-          "value": 8,
-          "points": 6
-        },
-        "Big Ten": {
-          "team": "Wisconsin",
-          "value": 9,
-          "points": 7
-        },
-        "Big 12": {
-          "team": "West Virginia",
-          "value": 9,
-          "points": 7
-        },
-        "Big East": {
-          "team": "Creighton",
-          "value": 11,
-          "points": 7
-        },
-        "SEC": {
-          "team": "Alabama",
-          "value": 13,
-          "points": 6
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Wake Forest",
-          "value": 7,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "East Carolina",
-          "value": 6,
-          "points": 5,
-          "counts": true
-        },
-        {
-          "team": "Little Rock",
-          "value": 8,
-          "points": 4,
-          "counts": false
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "Sacred Heart",
-          "value": 6,
-          "points": 5,
-          "counts": true
-        },
-        {
-          "team": "Gonzaga",
-          "value": 13,
-          "points": 6,
-          "counts": true
-        }
-      ],
-      "previousRank": 108
+      "previousRank": 109
     },
     {
       "name": "The Hackers",
@@ -8964,14 +8964,14 @@
       }
     },
     "McNeese State": {
-      "confW": 1,
+      "confW": 2,
       "nonConfW": 4,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 6,
+      "totalPoints": 8,
       "recentGames": [
         {
           "result": "L",
@@ -9447,7 +9447,7 @@
         {
           "result": "W",
           "opponent": "Robert Morris",
-          "score": "69-59"
+          "score": "69-57"
         }
       ],
       "nextGame": {
@@ -10070,129 +10070,6 @@
         "date": "Dec 12"
       }
     },
-    "Baylor": {
-      "confW": 0,
-      "nonConfW": 6,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 6,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "Jackson St",
-          "score": "104-55"
-        },
-        {
-          "result": "W",
-          "opponent": "Alabama",
-          "score": "68-63"
-        },
-        {
-          "result": "L",
-          "opponent": "Gonzaga",
-          "score": "64-72"
-        },
-        {
-          "result": "L",
-          "opponent": "TCU",
-          "score": "69-88"
-        },
-        {
-          "result": "W",
-          "opponent": "Memphis",
-          "score": "90-76"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Queens",
-        "date": "Dec 10"
-      }
-    },
-    "Florida International": {
-      "confW": 0,
-      "nonConfW": 6,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 6,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "Long Beach St",
-          "score": "79-75"
-        },
-        {
-          "result": "W",
-          "opponent": "Southern Utah",
-          "score": "81-66"
-        },
-        {
-          "result": "L",
-          "opponent": "Arkansas St",
-          "score": "88-92"
-        },
-        {
-          "result": "L",
-          "opponent": "FAU",
-          "score": "83-97"
-        },
-        {
-          "result": "W",
-          "opponent": "Jacksonville",
-          "score": "79-77"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Xavier",
-        "date": "Dec 12"
-      }
-    },
-    "Coastal Carolina": {
-      "confW": 0,
-      "nonConfW": 4,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 4,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Tennessee",
-          "score": "51-78"
-        },
-        {
-          "result": "L",
-          "opponent": "Campbell",
-          "score": "66-70"
-        },
-        {
-          "result": "W",
-          "opponent": "W Illinois",
-          "score": "60-57"
-        },
-        {
-          "result": "L",
-          "opponent": "Queens",
-          "score": "62-86"
-        },
-        {
-          "result": "W",
-          "opponent": "Winthrop",
-          "score": "88-80"
-        }
-      ],
-      "nextGame": {
-        "opponent": "East Carolina",
-        "date": "Dec 10"
-      }
-    },
     "Louisville": {
       "confW": 0,
       "nonConfW": 7,
@@ -10767,6 +10644,129 @@
         "date": "Dec 10"
       }
     },
+    "Baylor": {
+      "confW": 0,
+      "nonConfW": 6,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 6,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Jackson St",
+          "score": "104-55"
+        },
+        {
+          "result": "W",
+          "opponent": "Alabama",
+          "score": "68-63"
+        },
+        {
+          "result": "L",
+          "opponent": "Gonzaga",
+          "score": "64-72"
+        },
+        {
+          "result": "L",
+          "opponent": "TCU",
+          "score": "69-88"
+        },
+        {
+          "result": "W",
+          "opponent": "Memphis",
+          "score": "90-76"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Queens",
+        "date": "Dec 10"
+      }
+    },
+    "Florida International": {
+      "confW": 0,
+      "nonConfW": 6,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 6,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Long Beach St",
+          "score": "79-75"
+        },
+        {
+          "result": "W",
+          "opponent": "Southern Utah",
+          "score": "81-66"
+        },
+        {
+          "result": "L",
+          "opponent": "Arkansas St",
+          "score": "88-92"
+        },
+        {
+          "result": "L",
+          "opponent": "FAU",
+          "score": "83-97"
+        },
+        {
+          "result": "W",
+          "opponent": "Jacksonville",
+          "score": "79-77"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Xavier",
+        "date": "Dec 12"
+      }
+    },
+    "Coastal Carolina": {
+      "confW": 0,
+      "nonConfW": 4,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 4,
+      "recentGames": [
+        {
+          "result": "L",
+          "opponent": "Tennessee",
+          "score": "51-78"
+        },
+        {
+          "result": "L",
+          "opponent": "Campbell",
+          "score": "66-70"
+        },
+        {
+          "result": "W",
+          "opponent": "W Illinois",
+          "score": "60-57"
+        },
+        {
+          "result": "L",
+          "opponent": "Queens",
+          "score": "62-86"
+        },
+        {
+          "result": "W",
+          "opponent": "Winthrop",
+          "score": "88-80"
+        }
+      ],
+      "nextGame": {
+        "opponent": "East Carolina",
+        "date": "Dec 10"
+      }
+    },
     "North Carolina State": {
       "confW": 0,
       "nonConfW": 8,
@@ -10887,6 +10887,170 @@
       ],
       "nextGame": {
         "opponent": "Lindenwood",
+        "date": "Dec 12"
+      }
+    },
+    "UC San Diego": {
+      "confW": 0,
+      "nonConfW": 4,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 4,
+      "recentGames": [
+        {
+          "result": "L",
+          "opponent": "Seattle U",
+          "score": "64-90"
+        },
+        {
+          "result": "L",
+          "opponent": "San José St",
+          "score": "79-88"
+        },
+        {
+          "result": "W",
+          "opponent": "LMU",
+          "score": "84-77"
+        },
+        {
+          "result": "L",
+          "opponent": "CA Baptist",
+          "score": "77-83"
+        },
+        {
+          "result": "L",
+          "opponent": "UC Irvine",
+          "score": "57-77"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Stanton",
+        "date": "Dec 13"
+      }
+    },
+    "Boise State": {
+      "confW": 0,
+      "nonConfW": 7,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 7,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Idaho St",
+          "score": "88-71"
+        },
+        {
+          "result": "W",
+          "opponent": "Drake",
+          "score": "88-71"
+        },
+        {
+          "result": "W",
+          "opponent": "North Texas",
+          "score": "84-71"
+        },
+        {
+          "result": "W",
+          "opponent": "N Dakota St",
+          "score": "97-73"
+        },
+        {
+          "result": "L",
+          "opponent": "Wichita St",
+          "score": "75-93"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Texas A&M-CC",
+        "date": "Dec 12"
+      }
+    },
+    "Mississippi State": {
+      "confW": 0,
+      "nonConfW": 7,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 7,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Tulsa",
+          "score": "72-61"
+        },
+        {
+          "result": "L",
+          "opponent": "Wake Forest",
+          "score": "71-78"
+        },
+        {
+          "result": "L",
+          "opponent": "Penn State",
+          "score": "63-68"
+        },
+        {
+          "result": "W",
+          "opponent": "Georgia Tech",
+          "score": "90-80"
+        },
+        {
+          "result": "W",
+          "opponent": "Alabama A&M",
+          "score": "89-57"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Marquette",
+        "date": "Dec 12"
+      }
+    },
+    "Saint Louis": {
+      "confW": 0,
+      "nonConfW": 6,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 6,
+      "recentGames": [
+        {
+          "result": "L",
+          "opponent": "Grand Canyon",
+          "score": "88-91"
+        },
+        {
+          "result": "W",
+          "opponent": "Stanford",
+          "score": "66-64"
+        },
+        {
+          "result": "L",
+          "opponent": "South Florida",
+          "score": "84-87"
+        },
+        {
+          "result": "W",
+          "opponent": "AR-Pine Bluff",
+          "score": "110-65"
+        },
+        {
+          "result": "W",
+          "opponent": "SE Missouri",
+          "score": "98-73"
+        }
+      ],
+      "nextGame": {
+        "opponent": "DePaul",
         "date": "Dec 12"
       }
     },
@@ -11011,293 +11175,6 @@
       "nextGame": {
         "opponent": "Evansville",
         "date": "Dec 9"
-      }
-    },
-    "UC San Diego": {
-      "confW": 0,
-      "nonConfW": 4,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 4,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Seattle U",
-          "score": "64-90"
-        },
-        {
-          "result": "L",
-          "opponent": "San José St",
-          "score": "79-88"
-        },
-        {
-          "result": "W",
-          "opponent": "LMU",
-          "score": "84-77"
-        },
-        {
-          "result": "L",
-          "opponent": "CA Baptist",
-          "score": "77-83"
-        },
-        {
-          "result": "L",
-          "opponent": "UC Irvine",
-          "score": "57-77"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Stanton",
-        "date": "Dec 13"
-      }
-    },
-    "Boise State": {
-      "confW": 0,
-      "nonConfW": 7,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 7,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "Idaho St",
-          "score": "88-71"
-        },
-        {
-          "result": "W",
-          "opponent": "Drake",
-          "score": "88-71"
-        },
-        {
-          "result": "W",
-          "opponent": "North Texas",
-          "score": "84-71"
-        },
-        {
-          "result": "W",
-          "opponent": "N Dakota St",
-          "score": "97-73"
-        },
-        {
-          "result": "L",
-          "opponent": "Wichita St",
-          "score": "75-93"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Texas A&M-CC",
-        "date": "Dec 12"
-      }
-    },
-    "Arizona State": {
-      "confW": 0,
-      "nonConfW": 7,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 7,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "Oakland",
-          "score": "68-65"
-        },
-        {
-          "result": "L",
-          "opponent": "LSU",
-          "score": "92-94"
-        },
-        {
-          "result": "L",
-          "opponent": "South Carolina",
-          "score": "73-80"
-        },
-        {
-          "result": "W",
-          "opponent": "Montana",
-          "score": "72-57"
-        },
-        {
-          "result": "W",
-          "opponent": "Oklahoma",
-          "score": "59-54"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Mercer",
-        "date": "Dec 9"
-      }
-    },
-    "Providence": {
-      "confW": 0,
-      "nonConfW": 6,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 6,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "VCU",
-          "score": "72-66"
-        },
-        {
-          "result": "L",
-          "opponent": "Arizona",
-          "score": "66-84"
-        },
-        {
-          "result": "L",
-          "opponent": "BYU",
-          "score": "82-85"
-        },
-        {
-          "result": "W",
-          "opponent": "Stonehill",
-          "score": "61-52"
-        },
-        {
-          "result": "L",
-          "opponent": "Rhode Island",
-          "score": "71-75"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Fairfield",
-        "date": "Dec 9"
-      }
-    },
-    "New Mexico": {
-      "confW": 0,
-      "nonConfW": 6,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 6,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Santa Clara",
-          "score": "85-90"
-        },
-        {
-          "result": "L",
-          "opponent": "Wichita St",
-          "score": "60-85"
-        },
-        {
-          "result": "W",
-          "opponent": "Miss Valley St",
-          "score": "100-77"
-        },
-        {
-          "result": "W",
-          "opponent": "Utah State",
-          "score": "77-71"
-        },
-        {
-          "result": "W",
-          "opponent": "New Mexico St",
-          "score": "72-64"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Saint Mary's",
-        "date": "Dec 12"
-      }
-    },
-    "Mississippi State": {
-      "confW": 0,
-      "nonConfW": 7,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 7,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "Tulsa",
-          "score": "72-61"
-        },
-        {
-          "result": "L",
-          "opponent": "Wake Forest",
-          "score": "71-78"
-        },
-        {
-          "result": "L",
-          "opponent": "Penn State",
-          "score": "63-68"
-        },
-        {
-          "result": "W",
-          "opponent": "Georgia Tech",
-          "score": "90-80"
-        },
-        {
-          "result": "W",
-          "opponent": "Alabama A&M",
-          "score": "89-57"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Marquette",
-        "date": "Dec 12"
-      }
-    },
-    "Saint Louis": {
-      "confW": 0,
-      "nonConfW": 6,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 6,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Grand Canyon",
-          "score": "88-91"
-        },
-        {
-          "result": "W",
-          "opponent": "Stanford",
-          "score": "66-64"
-        },
-        {
-          "result": "L",
-          "opponent": "South Florida",
-          "score": "84-87"
-        },
-        {
-          "result": "W",
-          "opponent": "AR-Pine Bluff",
-          "score": "110-65"
-        },
-        {
-          "result": "W",
-          "opponent": "SE Missouri",
-          "score": "98-73"
-        }
-      ],
-      "nextGame": {
-        "opponent": "DePaul",
-        "date": "Dec 12"
       }
     },
     "UCF": {
@@ -11502,6 +11379,47 @@
       ],
       "nextGame": {
         "opponent": "Minnesota",
+        "date": "Dec 9"
+      }
+    },
+    "Arizona State": {
+      "confW": 0,
+      "nonConfW": 7,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 7,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Oakland",
+          "score": "68-65"
+        },
+        {
+          "result": "L",
+          "opponent": "LSU",
+          "score": "92-94"
+        },
+        {
+          "result": "L",
+          "opponent": "South Carolina",
+          "score": "73-80"
+        },
+        {
+          "result": "W",
+          "opponent": "Montana",
+          "score": "72-57"
+        },
+        {
+          "result": "W",
+          "opponent": "Oklahoma",
+          "score": "59-54"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Mercer",
         "date": "Dec 9"
       }
     },
@@ -11792,6 +11710,47 @@
         "date": "Dec 10"
       }
     },
+    "New Mexico": {
+      "confW": 0,
+      "nonConfW": 6,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 6,
+      "recentGames": [
+        {
+          "result": "L",
+          "opponent": "Santa Clara",
+          "score": "85-90"
+        },
+        {
+          "result": "L",
+          "opponent": "Wichita St",
+          "score": "60-85"
+        },
+        {
+          "result": "W",
+          "opponent": "Miss Valley St",
+          "score": "100-77"
+        },
+        {
+          "result": "W",
+          "opponent": "Utah State",
+          "score": "77-71"
+        },
+        {
+          "result": "W",
+          "opponent": "New Mexico St",
+          "score": "72-64"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Saint Mary's",
+        "date": "Dec 12"
+      }
+    },
     "Colorado State": {
       "confW": 0,
       "nonConfW": 6,
@@ -11874,45 +11833,45 @@
         "date": "Dec 12"
       }
     },
-    "Boston College": {
+    "Providence": {
       "confW": 0,
-      "nonConfW": 8,
+      "nonConfW": 6,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 8,
+      "totalPoints": 6,
       "recentGames": [
         {
           "result": "W",
-          "opponent": "NJIT",
-          "score": "79-59"
-        },
-        {
-          "result": "W",
-          "opponent": "UCF",
-          "score": "75-73"
+          "opponent": "VCU",
+          "score": "72-66"
         },
         {
           "result": "L",
-          "opponent": "Cincinnati",
-          "score": "59-70"
+          "opponent": "Arizona",
+          "score": "66-84"
         },
         {
           "result": "L",
-          "opponent": "Georgia",
-          "score": "61-68"
+          "opponent": "BYU",
+          "score": "82-85"
         },
         {
           "result": "W",
-          "opponent": "UMass Lowell",
-          "score": "75-59"
+          "opponent": "Stonehill",
+          "score": "61-52"
+        },
+        {
+          "result": "L",
+          "opponent": "Rhode Island",
+          "score": "71-75"
         }
       ],
       "nextGame": {
-        "opponent": "Northeastern",
-        "date": "Dec 10"
+        "opponent": "Fairfield",
+        "date": "Dec 9"
       }
     },
     "Marquette": {
@@ -12568,6 +12527,47 @@
       ],
       "nextGame": {
         "opponent": "Bluefield",
+        "date": "Dec 10"
+      }
+    },
+    "Boston College": {
+      "confW": 0,
+      "nonConfW": 8,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 8,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "NJIT",
+          "score": "79-59"
+        },
+        {
+          "result": "W",
+          "opponent": "UCF",
+          "score": "75-73"
+        },
+        {
+          "result": "L",
+          "opponent": "Cincinnati",
+          "score": "59-70"
+        },
+        {
+          "result": "L",
+          "opponent": "Georgia",
+          "score": "61-68"
+        },
+        {
+          "result": "W",
+          "opponent": "UMass Lowell",
+          "score": "75-59"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Northeastern",
         "date": "Dec 10"
       }
     },
@@ -13309,129 +13309,6 @@
         "date": "Dec 9"
       }
     },
-    "Denver": {
-      "confW": 0,
-      "nonConfW": 2,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 2,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "E Michigan",
-          "score": "68-70"
-        },
-        {
-          "result": "L",
-          "opponent": "Kansas",
-          "score": "67-84"
-        },
-        {
-          "result": "L",
-          "opponent": "New Mexico St",
-          "score": "54-65"
-        },
-        {
-          "result": "W",
-          "opponent": "Air Force",
-          "score": "87-75"
-        },
-        {
-          "result": "L",
-          "opponent": "SIUE",
-          "score": "56-58"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Kansas City",
-        "date": "Dec 8"
-      }
-    },
-    "Montana State": {
-      "confW": 0,
-      "nonConfW": 5,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 5,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "High Point",
-          "score": "74-85"
-        },
-        {
-          "result": "W",
-          "opponent": "NW Indian",
-          "score": "110-43"
-        },
-        {
-          "result": "W",
-          "opponent": "South Dakota",
-          "score": "84-72"
-        },
-        {
-          "result": "L",
-          "opponent": "N Arizona",
-          "score": "61-80"
-        },
-        {
-          "result": "W",
-          "opponent": "West Coast",
-          "score": "121-49"
-        }
-      ],
-      "nextGame": {
-        "opponent": "San Diego St",
-        "date": "Dec 12"
-      }
-    },
-    "Loyola MD": {
-      "confW": 0,
-      "nonConfW": 3,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 3,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Morgan St",
-          "score": "61-63"
-        },
-        {
-          "result": "L",
-          "opponent": "Virginia",
-          "score": "61-103"
-        },
-        {
-          "result": "W",
-          "opponent": "Rider",
-          "score": "71-54"
-        },
-        {
-          "result": "W",
-          "opponent": "Hartwick",
-          "score": "62-54"
-        },
-        {
-          "result": "L",
-          "opponent": "Dayton",
-          "score": "43-87"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Manhattan",
-        "date": "Dec 9"
-      }
-    },
     "UAB": {
       "confW": 0,
       "nonConfW": 6,
@@ -13760,126 +13637,126 @@
         "date": "Dec 11"
       }
     },
-    "North Carolina": {
+    "Denver": {
       "confW": 0,
-      "nonConfW": 6,
+      "nonConfW": 2,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 6,
+      "totalPoints": 2,
       "recentGames": [
         {
-          "result": "W",
-          "opponent": "Marshall",
-          "score": "88-72"
-        },
-        {
-          "result": "W",
-          "opponent": "Monmouth",
-          "score": "85-45"
+          "result": "L",
+          "opponent": "E Michigan",
+          "score": "68-70"
         },
         {
           "result": "L",
-          "opponent": "West Virginia",
-          "score": "59-72"
+          "opponent": "Kansas",
+          "score": "67-84"
         },
         {
           "result": "L",
-          "opponent": "Arkansas",
-          "score": "82-83"
+          "opponent": "New Mexico St",
+          "score": "54-65"
         },
         {
           "result": "W",
-          "opponent": "Butler",
-          "score": "84-80"
+          "opponent": "Air Force",
+          "score": "87-75"
+        },
+        {
+          "result": "L",
+          "opponent": "SIUE",
+          "score": "56-58"
         }
       ],
       "nextGame": {
-        "opponent": "Georgetown",
-        "date": "Dec 12"
-      }
-    },
-    "Alabama": {
-      "confW": 0,
-      "nonConfW": 6,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 6,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "Kennesaw St",
-          "score": "109-91"
-        },
-        {
-          "result": "L",
-          "opponent": "Baylor",
-          "score": "63-68"
-        },
-        {
-          "result": "W",
-          "opponent": "Kansas St",
-          "score": "104-91"
-        },
-        {
-          "result": "L",
-          "opponent": "Miami",
-          "score": "81-87"
-        },
-        {
-          "result": "L",
-          "opponent": "Miami",
-          "score": "68-101"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Houston",
+        "opponent": "Kansas City",
         "date": "Dec 8"
       }
     },
-    "Wake Forest": {
+    "Montana State": {
       "confW": 0,
-      "nonConfW": 7,
+      "nonConfW": 5,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 7,
+      "totalPoints": 5,
       "recentGames": [
         {
-          "result": "W",
-          "opponent": "W Carolina",
-          "score": "90-63"
+          "result": "L",
+          "opponent": "High Point",
+          "score": "74-85"
         },
         {
           "result": "W",
-          "opponent": "Mississippi St",
-          "score": "78-71"
+          "opponent": "NW Indian",
+          "score": "110-43"
+        },
+        {
+          "result": "W",
+          "opponent": "South Dakota",
+          "score": "84-72"
         },
         {
           "result": "L",
-          "opponent": "Memphis",
-          "score": "85-88"
-        },
-        {
-          "result": "L",
-          "opponent": "LSU",
-          "score": "80-84"
+          "opponent": "N Arizona",
+          "score": "61-80"
         },
         {
           "result": "W",
-          "opponent": "UMass",
-          "score": "88-59"
+          "opponent": "West Coast",
+          "score": "121-49"
         }
       ],
       "nextGame": {
-        "opponent": "Hampton",
+        "opponent": "San Diego St",
+        "date": "Dec 12"
+      }
+    },
+    "Loyola MD": {
+      "confW": 0,
+      "nonConfW": 3,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 3,
+      "recentGames": [
+        {
+          "result": "L",
+          "opponent": "Morgan St",
+          "score": "61-63"
+        },
+        {
+          "result": "L",
+          "opponent": "Virginia",
+          "score": "61-103"
+        },
+        {
+          "result": "W",
+          "opponent": "Rider",
+          "score": "71-54"
+        },
+        {
+          "result": "W",
+          "opponent": "Hartwick",
+          "score": "62-54"
+        },
+        {
+          "result": "L",
+          "opponent": "Dayton",
+          "score": "43-87"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Manhattan",
         "date": "Dec 9"
       }
     },
@@ -14004,6 +13881,129 @@
       "nextGame": {
         "opponent": "Rice",
         "date": "Dec 11"
+      }
+    },
+    "North Carolina": {
+      "confW": 0,
+      "nonConfW": 6,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 6,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Marshall",
+          "score": "88-72"
+        },
+        {
+          "result": "W",
+          "opponent": "Monmouth",
+          "score": "85-45"
+        },
+        {
+          "result": "L",
+          "opponent": "West Virginia",
+          "score": "59-72"
+        },
+        {
+          "result": "L",
+          "opponent": "Arkansas",
+          "score": "82-83"
+        },
+        {
+          "result": "W",
+          "opponent": "Butler",
+          "score": "84-80"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Georgetown",
+        "date": "Dec 12"
+      }
+    },
+    "Alabama": {
+      "confW": 0,
+      "nonConfW": 6,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 6,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Kennesaw St",
+          "score": "109-91"
+        },
+        {
+          "result": "L",
+          "opponent": "Baylor",
+          "score": "63-68"
+        },
+        {
+          "result": "W",
+          "opponent": "Kansas St",
+          "score": "104-91"
+        },
+        {
+          "result": "L",
+          "opponent": "Miami",
+          "score": "81-87"
+        },
+        {
+          "result": "L",
+          "opponent": "Miami",
+          "score": "68-101"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Houston",
+        "date": "Dec 8"
+      }
+    },
+    "Wake Forest": {
+      "confW": 0,
+      "nonConfW": 7,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 7,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "W Carolina",
+          "score": "90-63"
+        },
+        {
+          "result": "W",
+          "opponent": "Mississippi St",
+          "score": "78-71"
+        },
+        {
+          "result": "L",
+          "opponent": "Memphis",
+          "score": "85-88"
+        },
+        {
+          "result": "L",
+          "opponent": "LSU",
+          "score": "80-84"
+        },
+        {
+          "result": "W",
+          "opponent": "UMass",
+          "score": "88-59"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Hampton",
+        "date": "Dec 9"
       }
     },
     "Incarnate Word": {
@@ -14621,47 +14621,6 @@
         "date": "Dec 9"
       }
     },
-    "Rider": {
-      "confW": 1,
-      "nonConfW": 2,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 4,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Loyola MD",
-          "score": "54-71"
-        },
-        {
-          "result": "L",
-          "opponent": "Army",
-          "score": "64-65"
-        },
-        {
-          "result": "L",
-          "opponent": "UConn",
-          "score": "49-103"
-        },
-        {
-          "result": "W",
-          "opponent": "Canisius",
-          "score": "70-59"
-        },
-        {
-          "result": "L",
-          "opponent": "Niagara",
-          "score": "75-80"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Georgetown",
-        "date": "Dec 9"
-      }
-    },
     "Liberty": {
       "confW": 0,
       "nonConfW": 6,
@@ -14990,45 +14949,45 @@
         "date": "Dec 12"
       }
     },
-    "SE Louisiana": {
+    "Rider": {
       "confW": 1,
-      "nonConfW": 3,
+      "nonConfW": 2,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 5,
+      "totalPoints": 4,
       "recentGames": [
         {
-          "result": "W",
-          "opponent": "N Colorado",
-          "score": "70-60"
-        },
-        {
-          "result": "W",
-          "opponent": "North Dakota",
-          "score": "73-72"
+          "result": "L",
+          "opponent": "Loyola MD",
+          "score": "54-71"
         },
         {
           "result": "L",
-          "opponent": "G Washington",
-          "score": "61-78"
+          "opponent": "Army",
+          "score": "64-65"
+        },
+        {
+          "result": "L",
+          "opponent": "UConn",
+          "score": "49-103"
         },
         {
           "result": "W",
-          "opponent": "Incarnate Word",
-          "score": "68-63"
+          "opponent": "Canisius",
+          "score": "70-59"
         },
         {
-          "result": "W",
-          "opponent": "Hou Christian",
-          "score": "84-77"
+          "result": "L",
+          "opponent": "Niagara",
+          "score": "75-80"
         }
       ],
       "nextGame": {
-        "opponent": "California",
-        "date": "Dec 11"
+        "opponent": "Georgetown",
+        "date": "Dec 9"
       }
     },
     "George Mason": {
@@ -15070,6 +15029,47 @@
       "nextGame": {
         "opponent": "Morgan St",
         "date": "Dec 9"
+      }
+    },
+    "SE Louisiana": {
+      "confW": 2,
+      "nonConfW": 3,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 7,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "N Colorado",
+          "score": "70-60"
+        },
+        {
+          "result": "W",
+          "opponent": "North Dakota",
+          "score": "73-72"
+        },
+        {
+          "result": "L",
+          "opponent": "G Washington",
+          "score": "61-78"
+        },
+        {
+          "result": "W",
+          "opponent": "Incarnate Word",
+          "score": "68-63"
+        },
+        {
+          "result": "W",
+          "opponent": "Hou Christian",
+          "score": "84-77"
+        }
+      ],
+      "nextGame": {
+        "opponent": "California",
+        "date": "Dec 11"
       }
     },
     "SE Missouri State": {
@@ -16343,6 +16343,47 @@
         "date": "Dec 10"
       }
     },
+    "Tennessee": {
+      "confW": 0,
+      "nonConfW": 8,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 8,
+      "recentGames": [
+        {
+          "result": "W",
+          "opponent": "Maryland",
+          "score": "72-64"
+        },
+        {
+          "result": "W",
+          "opponent": "Iowa State",
+          "score": "75-64"
+        },
+        {
+          "result": "L",
+          "opponent": "Louisville",
+          "score": "64-84"
+        },
+        {
+          "result": "W",
+          "opponent": "Florida St",
+          "score": "87-75"
+        },
+        {
+          "result": "L",
+          "opponent": "NC State",
+          "score": "78-79"
+        }
+      ],
+      "nextGame": {
+        "opponent": "Purdue",
+        "date": "Dec 12"
+      }
+    },
     "VCU": {
       "confW": 0,
       "nonConfW": 7,
@@ -16423,88 +16464,6 @@
       "nextGame": {
         "opponent": "South Florida",
         "date": "Dec 13"
-      }
-    },
-    "Tennessee": {
-      "confW": 0,
-      "nonConfW": 8,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 8,
-      "recentGames": [
-        {
-          "result": "W",
-          "opponent": "Maryland",
-          "score": "72-64"
-        },
-        {
-          "result": "W",
-          "opponent": "Iowa State",
-          "score": "75-64"
-        },
-        {
-          "result": "L",
-          "opponent": "Louisville",
-          "score": "64-84"
-        },
-        {
-          "result": "W",
-          "opponent": "Florida St",
-          "score": "87-75"
-        },
-        {
-          "result": "L",
-          "opponent": "NC State",
-          "score": "78-79"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Purdue",
-        "date": "Dec 12"
-      }
-    },
-    "Quinnipiac": {
-      "confW": 0,
-      "nonConfW": 3,
-      "confTitlePts": 0,
-      "confTournWinPts": 0,
-      "confTournTitlePts": 0,
-      "ncaaSeedPts": 0,
-      "ncaaWinPts": 0,
-      "totalPoints": 3,
-      "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Maine",
-          "score": "67-69"
-        },
-        {
-          "result": "W",
-          "opponent": "Emerson",
-          "score": "85-57"
-        },
-        {
-          "result": "L",
-          "opponent": "Yale",
-          "score": "56-63"
-        },
-        {
-          "result": "L",
-          "opponent": "Iona",
-          "score": "82-86"
-        },
-        {
-          "result": "L",
-          "opponent": "Siena",
-          "score": "78-99"
-        }
-      ],
-      "nextGame": {
-        "opponent": "Hofstra",
-        "date": "Dec 12"
       }
     },
     "Purdue": {
@@ -16630,45 +16589,45 @@
         "date": "Dec 9"
       }
     },
-    "Little Rock": {
+    "Quinnipiac": {
       "confW": 0,
-      "nonConfW": 4,
+      "nonConfW": 3,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 4,
+      "totalPoints": 3,
       "recentGames": [
         {
           "result": "L",
-          "opponent": "North Florida",
-          "score": "87-99"
+          "opponent": "Maine",
+          "score": "67-69"
         },
         {
           "result": "W",
-          "opponent": "Ark Baptist",
-          "score": "82-47"
-        },
-        {
-          "result": "W",
-          "opponent": "Lane College",
-          "score": "88-58"
+          "opponent": "Emerson",
+          "score": "85-57"
         },
         {
           "result": "L",
-          "opponent": "Jax State",
-          "score": "59-73"
+          "opponent": "Yale",
+          "score": "56-63"
         },
         {
           "result": "L",
-          "opponent": "Arkansas St",
-          "score": "77-88"
+          "opponent": "Iona",
+          "score": "82-86"
+        },
+        {
+          "result": "L",
+          "opponent": "Siena",
+          "score": "78-99"
         }
       ],
       "nextGame": {
-        "opponent": "S Illinois",
-        "date": "Dec 13"
+        "opponent": "Hofstra",
+        "date": "Dec 12"
       }
     },
     "UNC Greensboro": {
@@ -16792,6 +16751,47 @@
       "nextGame": {
         "opponent": "SE Louisiana",
         "date": "Dec 11"
+      }
+    },
+    "Little Rock": {
+      "confW": 0,
+      "nonConfW": 4,
+      "confTitlePts": 0,
+      "confTournWinPts": 0,
+      "confTournTitlePts": 0,
+      "ncaaSeedPts": 0,
+      "ncaaWinPts": 0,
+      "totalPoints": 4,
+      "recentGames": [
+        {
+          "result": "L",
+          "opponent": "North Florida",
+          "score": "87-99"
+        },
+        {
+          "result": "W",
+          "opponent": "Ark Baptist",
+          "score": "82-47"
+        },
+        {
+          "result": "W",
+          "opponent": "Lane College",
+          "score": "88-58"
+        },
+        {
+          "result": "L",
+          "opponent": "Jax State",
+          "score": "59-73"
+        },
+        {
+          "result": "L",
+          "opponent": "Arkansas St",
+          "score": "77-88"
+        }
+      ],
+      "nextGame": {
+        "opponent": "S Illinois",
+        "date": "Dec 13"
       }
     },
     "Gardner-Webb": {
