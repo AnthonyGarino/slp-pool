@@ -479,7 +479,7 @@
     {
       "name": "Cohnmelo",
       "totalValue": 99,
-      "score": 100,
+      "score": 101,
       "picks": {
         "ACC": {
           "team": "Notre Dame",
@@ -535,7 +535,7 @@
         {
           "team": "IU Indy",
           "value": 5,
-          "points": 8,
+          "points": 9,
           "counts": true
         },
         {
@@ -2820,6 +2820,77 @@
       "previousRank": 28
     },
     {
+      "name": "Neff Jorko",
+      "totalValue": 100,
+      "score": 92,
+      "picks": {
+        "ACC": {
+          "team": "Miami",
+          "value": 13,
+          "points": 10
+        },
+        "Big Ten": {
+          "team": "UCLA",
+          "value": 13,
+          "points": 12
+        },
+        "Big 12": {
+          "team": "UCF",
+          "value": 7,
+          "points": 7
+        },
+        "Big East": {
+          "team": "Uconn",
+          "value": 16,
+          "points": 8
+        },
+        "SEC": {
+          "team": "LSU",
+          "value": 7,
+          "points": 10
+        }
+      },
+      "wildcards": [
+        {
+          "team": "Gonzaga",
+          "value": 13,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 13,
+          "counts": true
+        },
+        {
+          "team": "Eastern Michigan",
+          "value": 6,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "Central Michigan",
+          "value": 5,
+          "points": 4,
+          "counts": false
+        },
+        {
+          "team": "IU Indy",
+          "value": 5,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 7,
+          "counts": true
+        }
+      ],
+      "previousRank": 36
+    },
+    {
       "name": "Razor Razorbacks",
       "totalValue": 100,
       "score": 91,
@@ -3169,77 +3240,6 @@
           "team": "Fresno State",
           "value": 5,
           "points": 8,
-          "counts": true
-        }
-      ],
-      "previousRank": 36
-    },
-    {
-      "name": "Neff Jorko",
-      "totalValue": 100,
-      "score": 91,
-      "picks": {
-        "ACC": {
-          "team": "Miami",
-          "value": 13,
-          "points": 10
-        },
-        "Big Ten": {
-          "team": "UCLA",
-          "value": 13,
-          "points": 12
-        },
-        "Big 12": {
-          "team": "UCF",
-          "value": 7,
-          "points": 7
-        },
-        "Big East": {
-          "team": "Uconn",
-          "value": 16,
-          "points": 8
-        },
-        "SEC": {
-          "team": "LSU",
-          "value": 7,
-          "points": 10
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Gonzaga",
-          "value": 13,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 13,
-          "counts": true
-        },
-        {
-          "team": "Eastern Michigan",
-          "value": 6,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Central Michigan",
-          "value": 5,
-          "points": 4,
-          "counts": false
-        },
-        {
-          "team": "IU Indy",
-          "value": 5,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Florida International",
-          "value": 5,
-          "points": 7,
           "counts": true
         }
       ],
@@ -9123,8 +9123,8 @@
         }
       ],
       "nextGame": {
-        "opponent": "Illinois St",
-        "date": "Dec 17"
+        "opponent": "Indiana St",
+        "date": "Dec 19"
       }
     },
     "Seton Hall": {
@@ -9375,19 +9375,14 @@
     },
     "IU Indy": {
       "confW": 2,
-      "nonConfW": 4,
+      "nonConfW": 5,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 8,
+      "totalPoints": 9,
       "recentGames": [
-        {
-          "result": "L",
-          "opponent": "Tulsa",
-          "score": "62-93"
-        },
         {
           "result": "W",
           "opponent": "Robert Morris",
@@ -9407,6 +9402,11 @@
           "result": "L",
           "opponent": "Loyola Chicago",
           "score": "66-69"
+        },
+        {
+          "result": "W",
+          "opponent": "Judson",
+          "score": "122-61"
         }
       ],
       "nextGame": {
@@ -10681,8 +10681,8 @@
         }
       ],
       "nextGame": {
-        "opponent": "Murray St",
-        "date": "Dec 17"
+        "opponent": "Belmont",
+        "date": "Dec 22"
       }
     },
     "VMI": {
