@@ -834,7 +834,7 @@
     {
       "name": "Chad Kutzke",
       "totalValue": 100,
-      "score": 113,
+      "score": 114,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -878,7 +878,7 @@
         {
           "team": "New Mexico",
           "value": 9,
-          "points": 9,
+          "points": 10,
           "counts": true
         },
         {
@@ -905,7 +905,7 @@
     {
       "name": "Donut Holes",
       "totalValue": 100,
-      "score": 113,
+      "score": 114,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -949,7 +949,7 @@
         {
           "team": "New Mexico",
           "value": 9,
-          "points": 9,
+          "points": 10,
           "counts": true
         },
         {
@@ -1471,6 +1471,77 @@
       "previousRank": 16
     },
     {
+      "name": "Domsey",
+      "totalValue": 100,
+      "score": 111,
+      "picks": {
+        "ACC": {
+          "team": "Duke",
+          "value": 16,
+          "points": 11
+        },
+        "Big Ten": {
+          "team": "Iowa",
+          "value": 9,
+          "points": 10
+        },
+        "Big 12": {
+          "team": "Utah",
+          "value": 6,
+          "points": 7
+        },
+        "Big East": {
+          "team": "Xavier",
+          "value": 8,
+          "points": 11
+        },
+        "SEC": {
+          "team": "LSU",
+          "value": 7,
+          "points": 12
+        }
+      },
+      "wildcards": [
+        {
+          "team": "Gonzaga",
+          "value": 13,
+          "points": 7,
+          "counts": false
+        },
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 14,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 15,
+          "counts": true
+        },
+        {
+          "team": "New Mexico",
+          "value": 9,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "Ole Miss",
+          "value": 7,
+          "points": 12,
+          "counts": true
+        },
+        {
+          "team": "Florida International",
+          "value": 5,
+          "points": 9,
+          "counts": true
+        }
+      ],
+      "previousRank": 17
+    },
+    {
       "name": "Katzy33",
       "totalValue": 100,
       "score": 110,
@@ -1684,77 +1755,6 @@
       "previousRank": 17
     },
     {
-      "name": "Domsey",
-      "totalValue": 100,
-      "score": 110,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 11
-        },
-        "Big Ten": {
-          "team": "Iowa",
-          "value": 9,
-          "points": 10
-        },
-        "Big 12": {
-          "team": "Utah",
-          "value": 6,
-          "points": 7
-        },
-        "Big East": {
-          "team": "Xavier",
-          "value": 8,
-          "points": 11
-        },
-        "SEC": {
-          "team": "LSU",
-          "value": 7,
-          "points": 12
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Gonzaga",
-          "value": 13,
-          "points": 7,
-          "counts": false
-        },
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 14,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 15,
-          "counts": true
-        },
-        {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Ole Miss",
-          "value": 7,
-          "points": 12,
-          "counts": true
-        },
-        {
-          "team": "Florida International",
-          "value": 5,
-          "points": 9,
-          "counts": true
-        }
-      ],
-      "previousRank": 17
-    },
-    {
       "name": "Huskies1",
       "totalValue": 100,
       "score": 110,
@@ -1828,7 +1828,7 @@
     {
       "name": "In-State Tuition",
       "totalValue": 100,
-      "score": 108,
+      "score": 109,
       "picks": {
         "ACC": {
           "team": "North Carolina State",
@@ -1872,7 +1872,7 @@
         {
           "team": "New Mexico",
           "value": 9,
-          "points": 9,
+          "points": 10,
           "counts": true
         },
         {
@@ -2179,6 +2179,77 @@
         }
       ],
       "previousRank": 22
+    },
+    {
+      "name": "Curt's Winners",
+      "totalValue": 100,
+      "score": 108,
+      "picks": {
+        "ACC": {
+          "team": "Duke",
+          "value": 16,
+          "points": 11
+        },
+        "Big Ten": {
+          "team": "Illinois",
+          "value": 16,
+          "points": 13
+        },
+        "Big 12": {
+          "team": "Colorado",
+          "value": 6,
+          "points": 7
+        },
+        "Big East": {
+          "team": "Xavier",
+          "value": 8,
+          "points": 11
+        },
+        "SEC": {
+          "team": "LSU",
+          "value": 7,
+          "points": 12
+        }
+      },
+      "wildcards": [
+        {
+          "team": "Florida State",
+          "value": 9,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "High Point",
+          "value": 10,
+          "points": 14,
+          "counts": true
+        },
+        {
+          "team": "New Mexico",
+          "value": 9,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "Oregon",
+          "value": 7,
+          "points": 8,
+          "counts": false
+        },
+        {
+          "team": "Mississippi State",
+          "value": 6,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "Rhode Island",
+          "value": 6,
+          "points": 11,
+          "counts": true
+        }
+      ],
+      "previousRank": 27
     },
     {
       "name": "Crazyab",
@@ -2891,77 +2962,6 @@
       "previousRank": 27
     },
     {
-      "name": "Curt's Winners",
-      "totalValue": 100,
-      "score": 107,
-      "picks": {
-        "ACC": {
-          "team": "Duke",
-          "value": 16,
-          "points": 11
-        },
-        "Big Ten": {
-          "team": "Illinois",
-          "value": 16,
-          "points": 13
-        },
-        "Big 12": {
-          "team": "Colorado",
-          "value": 6,
-          "points": 7
-        },
-        "Big East": {
-          "team": "Xavier",
-          "value": 8,
-          "points": 11
-        },
-        "SEC": {
-          "team": "LSU",
-          "value": 7,
-          "points": 12
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Florida State",
-          "value": 9,
-          "points": 10,
-          "counts": true
-        },
-        {
-          "team": "High Point",
-          "value": 10,
-          "points": 14,
-          "counts": true
-        },
-        {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Oregon",
-          "value": 7,
-          "points": 8,
-          "counts": false
-        },
-        {
-          "team": "Mississippi State",
-          "value": 6,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Rhode Island",
-          "value": 6,
-          "points": 11,
-          "counts": true
-        }
-      ],
-      "previousRank": 27
-    },
-    {
       "name": "Logger Scoots 3",
       "totalValue": 100,
       "score": 107,
@@ -3106,7 +3106,7 @@
     {
       "name": "DrewL",
       "totalValue": 100,
-      "score": 106,
+      "score": 107,
       "picks": {
         "ACC": {
           "team": "Notre Dame",
@@ -3150,7 +3150,7 @@
         {
           "team": "New Mexico",
           "value": 9,
-          "points": 9,
+          "points": 10,
           "counts": true
         },
         {
@@ -3956,6 +3956,77 @@
       "previousRank": 46
     },
     {
+      "name": "Frankingeneral 1",
+      "totalValue": 100,
+      "score": 105,
+      "picks": {
+        "ACC": {
+          "team": "Florida State",
+          "value": 9,
+          "points": 10
+        },
+        "Big Ten": {
+          "team": "Iowa",
+          "value": 9,
+          "points": 10
+        },
+        "Big 12": {
+          "team": "Oklahoma State",
+          "value": 8,
+          "points": 10
+        },
+        "Big East": {
+          "team": "St Johns",
+          "value": 15,
+          "points": 12
+        },
+        "SEC": {
+          "team": "Vanderbilt",
+          "value": 12,
+          "points": 13
+        }
+      },
+      "wildcards": [
+        {
+          "team": "Xavier",
+          "value": 8,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "Boston College",
+          "value": 6,
+          "points": 11,
+          "counts": true
+        },
+        {
+          "team": "Arizona State",
+          "value": 8,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "New Mexico",
+          "value": 9,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "Baylor",
+          "value": 10,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "Loyola Chicago",
+          "value": 6,
+          "points": 8,
+          "counts": false
+        }
+      ],
+      "previousRank": 52
+    },
+    {
       "name": "DrCTX1",
       "totalValue": 100,
       "score": 104,
@@ -4240,77 +4311,6 @@
       "previousRank": 52
     },
     {
-      "name": "Frankingeneral 1",
-      "totalValue": 100,
-      "score": 104,
-      "picks": {
-        "ACC": {
-          "team": "Florida State",
-          "value": 9,
-          "points": 10
-        },
-        "Big Ten": {
-          "team": "Iowa",
-          "value": 9,
-          "points": 10
-        },
-        "Big 12": {
-          "team": "Oklahoma State",
-          "value": 8,
-          "points": 10
-        },
-        "Big East": {
-          "team": "St Johns",
-          "value": 15,
-          "points": 12
-        },
-        "SEC": {
-          "team": "Vanderbilt",
-          "value": 12,
-          "points": 13
-        }
-      },
-      "wildcards": [
-        {
-          "team": "Xavier",
-          "value": 8,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "Boston College",
-          "value": 6,
-          "points": 11,
-          "counts": true
-        },
-        {
-          "team": "Arizona State",
-          "value": 8,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Baylor",
-          "value": 10,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Loyola Chicago",
-          "value": 6,
-          "points": 8,
-          "counts": false
-        }
-      ],
-      "previousRank": 52
-    },
-    {
       "name": "ConnorPelton28",
       "totalValue": 100,
       "score": 104,
@@ -4384,7 +4384,7 @@
     {
       "name": "PhiSlamaJama",
       "totalValue": 100,
-      "score": 103,
+      "score": 104,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -4416,7 +4416,7 @@
         {
           "team": "New Mexico",
           "value": 9,
-          "points": 9,
+          "points": 10,
           "counts": true
         },
         {
@@ -5094,7 +5094,7 @@
     {
       "name": "Trinity Bantam",
       "totalValue": 100,
-      "score": 101,
+      "score": 102,
       "picks": {
         "ACC": {
           "team": "Duke",
@@ -5156,7 +5156,7 @@
         {
           "team": "New Mexico",
           "value": 9,
-          "points": 9,
+          "points": 10,
           "counts": true
         }
       ],
@@ -6725,6 +6725,77 @@
       "previousRank": 88
     },
     {
+      "name": "DrakeMayeMVP",
+      "totalValue": 100,
+      "score": 98,
+      "picks": {
+        "ACC": {
+          "team": "Clemson",
+          "value": 11,
+          "points": 7
+        },
+        "Big Ten": {
+          "team": "Iowa",
+          "value": 9,
+          "points": 10
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 9
+        },
+        "Big East": {
+          "team": "Seton Hall",
+          "value": 7,
+          "points": 13
+        },
+        "SEC": {
+          "team": "Auburn",
+          "value": 9,
+          "points": 9
+        }
+      },
+      "wildcards": [
+        {
+          "team": "VCU",
+          "value": 12,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "McNeese State",
+          "value": 10,
+          "points": 15,
+          "counts": true
+        },
+        {
+          "team": "New Mexico",
+          "value": 9,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "Boise State",
+          "value": 8,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "Dayton",
+          "value": 10,
+          "points": 6,
+          "counts": true
+        },
+        {
+          "team": "East Texas A&M",
+          "value": 5,
+          "points": 4,
+          "counts": false
+        }
+      ],
+      "previousRank": 91
+    },
+    {
       "name": "Remptorious 2",
       "totalValue": 100,
       "score": 97,
@@ -6791,77 +6862,6 @@
           "value": 5,
           "points": 10,
           "counts": true
-        }
-      ],
-      "previousRank": 91
-    },
-    {
-      "name": "DrakeMayeMVP",
-      "totalValue": 100,
-      "score": 97,
-      "picks": {
-        "ACC": {
-          "team": "Clemson",
-          "value": 11,
-          "points": 7
-        },
-        "Big Ten": {
-          "team": "Iowa",
-          "value": 9,
-          "points": 10
-        },
-        "Big 12": {
-          "team": "Baylor",
-          "value": 10,
-          "points": 9
-        },
-        "Big East": {
-          "team": "Seton Hall",
-          "value": 7,
-          "points": 13
-        },
-        "SEC": {
-          "team": "Auburn",
-          "value": 9,
-          "points": 9
-        }
-      },
-      "wildcards": [
-        {
-          "team": "VCU",
-          "value": 12,
-          "points": 10,
-          "counts": true
-        },
-        {
-          "team": "McNeese State",
-          "value": 10,
-          "points": 15,
-          "counts": true
-        },
-        {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Boise State",
-          "value": 8,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Dayton",
-          "value": 10,
-          "points": 6,
-          "counts": true
-        },
-        {
-          "team": "East Texas A&M",
-          "value": 5,
-          "points": 4,
-          "counts": false
         }
       ],
       "previousRank": 91
@@ -8074,6 +8074,77 @@
       "previousRank": 109
     },
     {
+      "name": "North Shore Joe",
+      "totalValue": 100,
+      "score": 90,
+      "picks": {
+        "ACC": {
+          "team": "North Carolina",
+          "value": 12,
+          "points": 9
+        },
+        "Big Ten": {
+          "team": "Wisconsin",
+          "value": 9,
+          "points": 9
+        },
+        "Big 12": {
+          "team": "Baylor",
+          "value": 10,
+          "points": 9
+        },
+        "Big East": {
+          "team": "Uconn",
+          "value": 16,
+          "points": 10
+        },
+        "SEC": {
+          "team": "Auburn",
+          "value": 9,
+          "points": 9
+        }
+      },
+      "wildcards": [
+        {
+          "team": "New Mexico",
+          "value": 9,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "Illinois State",
+          "value": 9,
+          "points": 9,
+          "counts": true
+        },
+        {
+          "team": "Yale",
+          "value": 8,
+          "points": 8,
+          "counts": true
+        },
+        {
+          "team": "Northern Iowa",
+          "value": 7,
+          "points": 7,
+          "counts": true
+        },
+        {
+          "team": "Drake",
+          "value": 6,
+          "points": 10,
+          "counts": true
+        },
+        {
+          "team": "Indiana State",
+          "value": 5,
+          "points": 5,
+          "counts": false
+        }
+      ],
+      "previousRank": 110
+    },
+    {
       "name": "Andrew Schwartz 2",
       "totalValue": 100,
       "score": 89,
@@ -8140,77 +8211,6 @@
           "value": 5,
           "points": 4,
           "counts": true
-        }
-      ],
-      "previousRank": 110
-    },
-    {
-      "name": "North Shore Joe",
-      "totalValue": 100,
-      "score": 89,
-      "picks": {
-        "ACC": {
-          "team": "North Carolina",
-          "value": 12,
-          "points": 9
-        },
-        "Big Ten": {
-          "team": "Wisconsin",
-          "value": 9,
-          "points": 9
-        },
-        "Big 12": {
-          "team": "Baylor",
-          "value": 10,
-          "points": 9
-        },
-        "Big East": {
-          "team": "Uconn",
-          "value": 16,
-          "points": 10
-        },
-        "SEC": {
-          "team": "Auburn",
-          "value": 9,
-          "points": 9
-        }
-      },
-      "wildcards": [
-        {
-          "team": "New Mexico",
-          "value": 9,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Illinois State",
-          "value": 9,
-          "points": 9,
-          "counts": true
-        },
-        {
-          "team": "Yale",
-          "value": 8,
-          "points": 8,
-          "counts": true
-        },
-        {
-          "team": "Northern Iowa",
-          "value": 7,
-          "points": 7,
-          "counts": true
-        },
-        {
-          "team": "Drake",
-          "value": 6,
-          "points": 10,
-          "counts": true
-        },
-        {
-          "team": "Indiana State",
-          "value": 5,
-          "points": 5,
-          "counts": false
         }
       ],
       "previousRank": 110
@@ -10482,13 +10482,13 @@
     },
     "New Mexico": {
       "confW": 0,
-      "nonConfW": 9,
+      "nonConfW": 10,
       "confTitlePts": 0,
       "confTournWinPts": 0,
       "confTournTitlePts": 0,
       "ncaaSeedPts": 0,
       "ncaaWinPts": 0,
-      "totalPoints": 9,
+      "totalPoints": 10,
       "recentGames": [
         {
           "result": "W",
